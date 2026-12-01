@@ -1,0 +1,39 @@
+{
+ "bm25": {
+  "recall@5": 0.9,
+  "ms_per_query": 15,
+  "misses": [
+   {
+    "query": "amoxicillin pediatric dosing oral suspension mg/kg",
+    "top": [
+     "fda:amoxicillin-and-clavulanate-potassium:dosage:7",
+     "fda:amoxicillin-and-clavulanate-potassium:dosage:5",
+     "fda:amoxicillin-and-clavulanate-potassium:populations:3"
+    ]
+   },
+   {
+    "query": "methylphenidate extended release drug interactions MAO inhibitors",
+    "top": [
+     "fda-shortage:methylphenidate-hydrochloride-tablet-ext",
+     "fda-shortage:methylphenidate-hydrochloride-tablet-ext:3",
+     "fda-shortage:methylphenidate-hydrochloride-tablet-ext:2"
+    ]
+   }
+  ]
+ },
+ "dense": {
+  "recall@5": 1.0,
+  "ms_per_query": 90,
+  "misses": []
+ },
+ "hybrid": {
+  "recall@5": 1.0,
+  "ms_per_query": 30,
+  "misses": []
+ },
+ "hybrid+rerank": {
+  "recall@5": 1.0,
+  "ms_per_query": 1050,
+  "misses": []
+ }
+}

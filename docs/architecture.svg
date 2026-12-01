@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6a72"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#c9d2d4;stroke-width:1.2}
+      .grp{fill:#f4f6f5;stroke:#dde2e2;stroke-width:1}
+      .t{font-size:13px;fill:#15232a;font-weight:600}
+      .s{font-size:11px;fill:#5c6a72}
+      .h{font-size:11px;fill:#69767d;font-weight:700;letter-spacing:.08em}
+      .ln{stroke:#5c6a72;stroke-width:1.3;fill:none}
+      .dash{stroke-dasharray:4 3}
+    </style>
+  </defs>
+  <rect width="1160" height="700" fill="#ffffff"/>
+
+  <!-- user + UI -->
+  <rect x="20" y="30" width="190" height="96" rx="10" fill="#ecebf8" stroke="#b9b3e3"/>
+  <text x="36" y="56" class="t">Pharmacist</text>
+  <text x="36" y="76" class="s">describes shortage, answers</text>
+  <text x="36" y="91" class="s">questions, approves gates,</text>
+  <text x="36" y="106" class="s">adds new information</text>
+
+  <rect x="20" y="160" width="190" height="110" rx="10" class="box"/>
+  <text x="36" y="186" class="t">React UI</text>
+  <text x="36" y="206" class="s">live task graph (React Flow)</text>
+  <text x="36" y="221" class="s">agent trace, citations</text>
+  <text x="36" y="236" class="s">approval forms, allocation,</text>
+  <text x="36" y="251" class="s">protocol and outbox</text>
+
+  <rect x="20" y="304" width="190" height="80" rx="10" class="box"/>
+  <text x="36" y="330" class="t">FastAPI</text>
+  <text x="36" y="350" class="s">REST + server-sent events</text>
+  <text x="36" y="365" class="s">case runner (threads)</text>
+
+  <path d="M115 126 V160" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path d="M115 270 V304" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+
+  <!-- LangGraph runtime -->
+  <rect x="240" y="20" width="560" height="430" rx="12" class="grp"/>
+  <text x="258" y="44" class="h">LANGGRAPH STATE MACHINE  ·  SQLITE CHECKPOINTS</text>
+
+  <rect x="400" y="60" width="240" height="78" rx="10" fill="#e3eff0" stroke="#9cc3c9"/>
+  <text x="416" y="86" class="t">Supervisor / planner</text>
+  <text x="416" y="105" class="s">task DAG with dependencies and status,</text>
+  <text x="416" y="120" class="s">next ready task, targeted re-planning</text>
+
+  <!-- agents -->
+  <g>
+    <rect x="258" y="178" width="120" height="64" rx="9" class="box"/>
+    <text x="270" y="201" class="t">Intake</text><text x="270" y="219" class="s">case, follow-ups,</text><text x="270" y="231" class="s">scope guard</text>
+    <rect x="390" y="178" width="124" height="64" rx="9" class="box"/>
+    <text x="402" y="201" class="t">Shortage intel</text><text x="402" y="219" class="s">status, stock,</text><text x="402" y="231" class="s">policy tier</text>
+    <rect x="526" y="178" width="124" height="64" rx="9" class="box"/>
+    <text x="538" y="201" class="t">Clinical evidence</text><text x="538" y="219" class="s">alternatives with</text><text x="538" y="231" class="s">label evidence</text>
+    <rect x="662" y="178" width="120" height="64" rx="9" class="box" stroke="#e0a9a3"/>
+    <text x="674" y="201" class="t">Safety</text><text x="674" y="219" class="s">independent review,</text><text x="674" y="231" class="s">can veto</text>
+
+    <rect x="258" y="262" width="120" height="64" rx="9" class="box"/>
+    <text x="270" y="285" class="t">Verifier</text><text x="270" y="303" class="s">claim vs source</text><text x="270" y="315" class="s">checks</text>
+    <rect x="390" y="262" width="124" height="64" rx="9" class="box"/>
+    <text x="402" y="285" class="t">Supply</text><text x="402" y="303" class="s">allocation and</text><text x="402" y="315" class="s">transfers</text>
+    <rect x="526" y="262" width="124" height="64" rx="9" class="box"/>
+    <text x="538" y="285" class="t">Communications</text><text x="538" y="303" class="s">protocol, drafts</text><text x="538" y="315" class="s">held for approval</text>
+    <rect x="662" y="262" width="120" height="64" rx="9" fill="#ecebf8" stroke="#b9b3e3"/>
+    <text x="674" y="285" class="t">Human gates</text><text x="674" y="303" class="s">interrupt + resume</text><text x="674" y="315" class="s">(4 approvals)</text>
+  </g>
+  <path d="M520 138 V160 H318 V178" class="ln" marker-end="url(#a)"/>
+  <path d="M452 160 V178" class="ln" marker-end="url(#a)"/>
+  <path d="M588 160 V178" class="ln" marker-end="url(#a)"/>
+  <path d="M520 160 H722 V178" class="ln" marker-end="url(#a)"/>
+  <path d="M722 236 V262" class="ln dash"/>
+  <text x="258" y="352" class="s">Every agent returns to the supervisor. Vetoes, rejected shortlists, tool failures and pharmacist changes</text>
+  <text x="258" y="367" class="s">cause the supervisor to reset only the affected tasks (and their dependants) or add a new search round.</text>
+
+  <rect x="258" y="384" width="524" height="50" rx="9" fill="#fbf0e1" stroke="#e8c78f"/>
+  <text x="272" y="405" class="t">Agent loop</text>
+  <text x="272" y="423" class="s">model chooses tools from the agent's own subset, sees results, ends with a schema-validated submit</text>
+
+  <path d="M210 344 H240" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+
+  <!-- LLM -->
+  <rect x="830" y="20" width="310" height="150" rx="12" class="grp"/>
+  <text x="848" y="44" class="h">LANGUAGE MODEL</text>
+  <rect x="848" y="56" width="274" height="50" rx="9" class="box"/>
+  <text x="862" y="77" class="t">Qwen2.5-7B-Instruct (AWQ)</text>
+  <text x="862" y="94" class="s">vLLM on Colab T4, tunnel, tool calling</text>
+  <rect x="848" y="112" width="274" height="46" rx="9" class="box"/>
+  <text x="862" y="132" class="t">Fallback</text>
+  <text x="862" y="148" class="s">Hugging Face Inference Providers</text>
+  <path d="M800 100 H830" class="ln" marker-end="url(#a)"/>
+
+  <!-- tools -->
+  <rect x="830" y="190" width="310" height="260" rx="12" class="grp"/>
+  <text x="848" y="214" class="h">TOOLS</text>
+  <text x="848" y="240" class="t">External (live, cache fallback)</text>
+  <text x="848" y="258" class="s">openfda_label · fda_shortage_status</text>
+  <text x="848" y="274" class="s">rxnorm_lookup · rxclass_members</text>
+  <text x="848" y="304" class="t">Local</text>
+  <text x="848" y="322" class="s">knowledge_search (hybrid RAG)</text>
+  <text x="848" y="338" class="s">clinical_calculator · inventory_query</text>
+  <text x="848" y="354" class="s">allocation_optimizer</text>
+  <text x="848" y="384" class="t">Actions</text>
+  <text x="848" y="402" class="s">generate_protocol_document</text>
+  <text x="848" y="418" class="s">draft_message · send_message (approval-gated)</text>
+  <path d="M800 300 H830" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+
+  <!-- data -->
+  <rect x="240" y="480" width="900" height="200" rx="12" class="grp"/>
+  <text x="258" y="504" class="h">KNOWLEDGE AND DATA</text>
+  <rect x="258" y="518" width="420" height="146" rx="10" class="box"/>
+  <text x="274" y="542" class="t">Retrieval index (6,073 chunks)</text>
+  <text x="274" y="562" class="s">openFDA labels for 70 drugs, by section</text>
+  <text x="274" y="578" class="s">openFDA drug-shortage records</text>
+  <text x="274" y="594" class="s">WHO Essential Medicines List 2025 · WHO AWaRe Antibiotic Book</text>
+  <text x="274" y="610" class="s">Network policies KHN-PHA-014/022/031, KHN-NET-003 (synthetic)</text>
+  <text x="274" y="634" class="s">BM25 + bge-small embeddings, weighted RRF, MiniLM cross-encoder</text>
+  <text x="274" y="650" class="s">ONNX Runtime on CPU · stable citation ids</text>
+  <rect x="696" y="518" width="210" height="146" rx="10" class="box"/>
+  <text x="712" y="542" class="t">Inventory (SQLite)</text>
+  <text x="712" y="562" class="s">3 sites, 20 wards with priority</text>
+  <text x="712" y="578" class="s">40 products (real NDC codes)</text>
+  <text x="712" y="594" class="s">stock, daily use, orders</text>
+  <text x="712" y="610" class="s">synthetic levels</text>
+  <rect x="924" y="518" width="198" height="146" rx="10" class="box"/>
+  <text x="940" y="542" class="t">Case state</text>
+  <text x="940" y="562" class="s">checkpoints per case</text>
+  <text x="940" y="578" class="s">trace events, sources,</text>
+  <text x="940" y="594" class="s">documents, outbox</text>
+  <path d="M985 450 V480" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path d="M520 450 V480" class="ln" marker-end="url(#a)" marker-start="url(#a)"/>
+</svg>

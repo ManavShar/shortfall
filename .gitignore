@@ -19,3 +19,4 @@ backend/app/data/raw/
 backend/app/data/outputs/
 backend/app/data/checkpoints.sqlite*
 *.log
+frontend/*.tsbuildinfo
