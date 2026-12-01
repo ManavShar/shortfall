@@ -1,0 +1,3434 @@
+{
+ "drugs": {
+  "cisplatin": {
+   "drug": "cisplatin",
+   "rxcui": [
+    "2555"
+   ],
+   "classes": [
+    {
+     "class_id": "L01XA",
+     "class_name": "Platinum compounds",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175073",
+     "class_name": "Platinum-containing Compounds",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175413",
+     "class_name": "Platinum-based Drug",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "carboplatin": {
+   "drug": "carboplatin",
+   "rxcui": [
+    "40048"
+   ],
+   "classes": [
+    {
+     "class_id": "L01XA",
+     "class_name": "Platinum compounds",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175073",
+     "class_name": "Platinum-containing Compounds",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175413",
+     "class_name": "Platinum-based Drug",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "oxaliplatin": {
+   "drug": "oxaliplatin",
+   "rxcui": [
+    "32592"
+   ],
+   "classes": [
+    {
+     "class_id": "L01XA",
+     "class_name": "Platinum compounds",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175073",
+     "class_name": "Platinum-containing Compounds",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175413",
+     "class_name": "Platinum-based Drug",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "methotrexate": {
+   "drug": "methotrexate",
+   "rxcui": [
+    "6851"
+   ],
+   "classes": [
+    {
+     "class_id": "L01BA",
+     "class_name": "Folic acid analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "L04AX",
+     "class_name": "Other immunosuppressants",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000111",
+     "class_name": "Folic Acid Metabolism Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175584",
+     "class_name": "Folate Analog Metabolic Inhibitor",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "fluorouracil": {
+   "drug": "fluorouracil",
+   "rxcui": [
+    "4492"
+   ],
+   "classes": [
+    {
+     "class_id": "L01BC",
+     "class_name": "Pyrimidine analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000233",
+     "class_name": "Nucleic Acid Synthesis Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175595",
+     "class_name": "Nucleoside Metabolic Inhibitor",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "gemcitabine": {
+   "drug": "gemcitabine",
+   "rxcui": [
+    "12574"
+   ],
+   "classes": [
+    {
+     "class_id": "L01BC",
+     "class_name": "Pyrimidine analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000233",
+     "class_name": "Nucleic Acid Synthesis Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175595",
+     "class_name": "Nucleoside Metabolic Inhibitor",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "amoxicillin": {
+   "drug": "amoxicillin",
+   "rxcui": [
+    "723"
+   ],
+   "classes": [
+    {
+     "class_id": "A02BD",
+     "class_name": "Combinations for eradication of Helicobacter pylori",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "J01CA",
+     "class_name": "Penicillins with extended spectrum",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010406",
+     "class_name": "Penicillins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175497",
+     "class_name": "Penicillin-class Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "amoxicillin and clavulanate potassium": {
+   "drug": "amoxicillin and clavulanate potassium",
+   "rxcui": [
+    "723"
+   ],
+   "classes": [
+    {
+     "class_id": "A02BD",
+     "class_name": "Combinations for eradication of Helicobacter pylori",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "J01CA",
+     "class_name": "Penicillins with extended spectrum",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010406",
+     "class_name": "Penicillins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175497",
+     "class_name": "Penicillin-class Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "penicillin v potassium": {
+   "drug": "penicillin v potassium",
+   "rxcui": [
+    "203195"
+   ],
+   "classes": [
+    {
+     "class_id": "J01CE",
+     "class_name": "Beta-lactamase sensitive penicillins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010406",
+     "class_name": "Penicillins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175497",
+     "class_name": "Penicillin-class Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "cephalexin": {
+   "drug": "cephalexin",
+   "rxcui": [
+    "2231"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DB",
+     "class_name": "First-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "cefuroxime axetil": {
+   "drug": "cefuroxime axetil",
+   "rxcui": [
+    "20493"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DC",
+     "class_name": "Second-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "cefdinir": {
+   "drug": "cefdinir",
+   "rxcui": [
+    "25037"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DD",
+     "class_name": "Third-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "cefadroxil": {
+   "drug": "cefadroxil",
+   "rxcui": [
+    "2177"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DB",
+     "class_name": "First-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "azithromycin": {
+   "drug": "azithromycin",
+   "rxcui": [
+    "18631"
+   ],
+   "classes": [
+    {
+     "class_id": "J01FA",
+     "class_name": "Macrolides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D018942",
+     "class_name": "Macrolides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175935",
+     "class_name": "Macrolide Antimicrobial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "clarithromycin": {
+   "drug": "clarithromycin",
+   "rxcui": [
+    "21212"
+   ],
+   "classes": [
+    {
+     "class_id": "J01FA",
+     "class_name": "Macrolides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D018942",
+     "class_name": "Macrolides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175935",
+     "class_name": "Macrolide Antimicrobial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000182141",
+     "class_name": "Cytochrome P450 3A4 Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000185503",
+     "class_name": "P-Glycoprotein Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000190114",
+     "class_name": "Cytochrome P450 3A Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    }
+   ]
+  },
+  "doxycycline hyclate": {
+   "drug": "doxycycline hyclate",
+   "rxcui": [
+    "23663"
+   ],
+   "classes": [
+    {
+     "class_id": "A01AB",
+     "class_name": "Antiinfectives and antiseptics for local oral treatment",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "J01AA",
+     "class_name": "Tetracyclines",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D013754",
+     "class_name": "Tetracyclines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175882",
+     "class_name": "Tetracycline-class Drug",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "clindamycin hydrochloride": {
+   "drug": "clindamycin hydrochloride",
+   "rxcui": [
+    "81982"
+   ],
+   "classes": [
+    {
+     "class_id": "D10AF",
+     "class_name": "Antiinfectives for treatment of acne",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "G01AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "J01FF",
+     "class_name": "Lincosamides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D055231",
+     "class_name": "Lincosamides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000009982",
+     "class_name": "Decreased Sebaceous Gland Activity",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175443",
+     "class_name": "Lincosamide Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175731",
+     "class_name": "Neuromuscular Blockade",
+     "class_type": "PE",
+     "rela": "has_pe"
+    }
+   ]
+  },
+  "penicillin g benzathine": {
+   "drug": "penicillin g benzathine",
+   "rxcui": [
+    "7982"
+   ],
+   "classes": [
+    {
+     "class_id": "J01CE",
+     "class_name": "Beta-lactamase sensitive penicillins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010406",
+     "class_name": "Penicillins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175497",
+     "class_name": "Penicillin-class Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "cefazolin": {
+   "drug": "cefazolin",
+   "rxcui": [
+    "2180"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DB",
+     "class_name": "First-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "ceftriaxone": {
+   "drug": "ceftriaxone",
+   "rxcui": [
+    "2193"
+   ],
+   "classes": [
+    {
+     "class_id": "J01DD",
+     "class_name": "Third-generation cephalosporins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002511",
+     "class_name": "Cephalosporins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175488",
+     "class_name": "Cephalosporin Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "vancomycin hydrochloride": {
+   "drug": "vancomycin hydrochloride",
+   "rxcui": [
+    "66955"
+   ],
+   "classes": [
+    {
+     "class_id": "A07AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "J01XA",
+     "class_name": "Glycopeptide antibacterials",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01AA",
+     "class_name": "Antibiotics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D006020",
+     "class_name": "Glycopeptides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175491",
+     "class_name": "Glycopeptide Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "piperacillin and tazobactam": {
+   "drug": "piperacillin and tazobactam",
+   "rxcui": [
+    "8339"
+   ],
+   "classes": [
+    {
+     "class_id": "J01CA",
+     "class_name": "Penicillins with extended spectrum",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010406",
+     "class_name": "Penicillins",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175497",
+     "class_name": "Penicillin-class Antibacterial",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "heparin sodium": {
+   "drug": "heparin sodium",
+   "rxcui": [
+    "314659",
+    "9877"
+   ],
+   "classes": [
+    {
+     "class_id": "B01AB",
+     "class_name": "Heparin group",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05BA",
+     "class_name": "Heparins or heparinoids for topical use",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01XA",
+     "class_name": "Other ophthalmologicals",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  },
+  "enoxaparin sodium": {
+   "drug": "enoxaparin sodium",
+   "rxcui": [
+    "221095"
+   ],
+   "classes": [
+    {
+     "class_id": "B01AB",
+     "class_name": "Heparin group",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D006495",
+     "class_name": "Heparin, Low-Molecular-Weight",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175586",
+     "class_name": "Low Molecular Weight Heparin",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "fondaparinux sodium": {
+   "drug": "fondaparinux sodium",
+   "rxcui": [
+    "322154"
+   ],
+   "classes": [
+    {
+     "class_id": "B01AX",
+     "class_name": "Other antithrombotic agents",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175635",
+     "class_name": "Factor Xa Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175637",
+     "class_name": "Factor Xa Inhibitor",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "dalteparin sodium": {
+   "drug": "dalteparin sodium",
+   "rxcui": [
+    "82137"
+   ],
+   "classes": [
+    {
+     "class_id": "B01AB",
+     "class_name": "Heparin group",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D006495",
+     "class_name": "Heparin, Low-Molecular-Weight",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175586",
+     "class_name": "Low Molecular Weight Heparin",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175980",
+     "class_name": "Anti-coagulant",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "lidocaine hydrochloride": {
+   "drug": "lidocaine hydrochloride",
+   "rxcui": [
+    "142440"
+   ],
+   "classes": [
+    {
+     "class_id": "C01BB",
+     "class_name": "Antiarrhythmics, class Ib",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05AD",
+     "class_name": "Local anesthetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D04AB",
+     "class_name": "Anesthetics for topical use",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N01BB",
+     "class_name": "Amides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R02AD",
+     "class_name": "Anesthetics, local",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01HA",
+     "class_name": "Local anesthetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S02DA",
+     "class_name": "Analgesics and anesthetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175426",
+     "class_name": "Antiarrhythmic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175682",
+     "class_name": "Amide Local Anesthetic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "bupivacaine hydrochloride": {
+   "drug": "bupivacaine hydrochloride",
+   "rxcui": [
+    "267396"
+   ],
+   "classes": [
+    {
+     "class_id": "N01BB",
+     "class_name": "Amides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D000577",
+     "class_name": "Amides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175682",
+     "class_name": "Amide Local Anesthetic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175976",
+     "class_name": "Local Anesthesia",
+     "class_type": "PE",
+     "rela": "has_pe"
+    }
+   ]
+  },
+  "ropivacaine hydrochloride": {
+   "drug": "ropivacaine hydrochloride",
+   "rxcui": [
+    "236539"
+   ],
+   "classes": [
+    {
+     "class_id": "N01BB",
+     "class_name": "Amides",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D000577",
+     "class_name": "Amides",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175682",
+     "class_name": "Amide Local Anesthetic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175976",
+     "class_name": "Local Anesthesia",
+     "class_type": "PE",
+     "rela": "has_pe"
+    }
+   ]
+  },
+  "epinephrine": {
+   "drug": "epinephrine",
+   "rxcui": [
+    "3992"
+   ],
+   "classes": [
+    {
+     "class_id": "A01AD",
+     "class_name": "Other agents for local oral treatment",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B02BC",
+     "class_name": "Local hemostatics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C01CA",
+     "class_name": "Adrenergic and dopaminergic agents",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01AA",
+     "class_name": "Sympathomimetics, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R03AA",
+     "class_name": "Alpha- and beta-adrenoreceptor agonists",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01EA",
+     "class_name": "Sympathomimetics in glaucoma therapy",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002395",
+     "class_name": "Catecholamines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000000209",
+     "class_name": "Adrenergic alpha-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000000245",
+     "class_name": "Adrenergic beta-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175552",
+     "class_name": "alpha-Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175555",
+     "class_name": "beta-Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175570",
+     "class_name": "Catecholamine",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "norepinephrine bitartrate": {
+   "drug": "norepinephrine bitartrate",
+   "rxcui": [
+    "7508"
+   ],
+   "classes": [
+    {
+     "class_id": "C01CA",
+     "class_name": "Adrenergic and dopaminergic agents",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D002395",
+     "class_name": "Catecholamines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175570",
+     "class_name": "Catecholamine",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "vasopressin": {
+   "drug": "vasopressin",
+   "rxcui": [
+    "11149"
+   ],
+   "classes": []
+  },
+  "phenylephrine hydrochloride": {
+   "drug": "phenylephrine hydrochloride",
+   "rxcui": [
+    "8164"
+   ],
+   "classes": [
+    {
+     "class_id": "C01CA",
+     "class_name": "Adrenergic and dopaminergic agents",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05AX",
+     "class_name": "Other agents for treatment of hemorrhoids and anal fissures for topical use",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01AA",
+     "class_name": "Sympathomimetics, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01AB",
+     "class_name": "Sympathomimetics, combinations excl. corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01BA",
+     "class_name": "Sympathomimetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01FB",
+     "class_name": "Sympathomimetics excl. antiglaucoma preparations",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01GA",
+     "class_name": "Sympathomimetics used as decongestants",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000186105",
+     "class_name": "alpha-1 Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "atropine sulfate": {
+   "drug": "atropine sulfate",
+   "rxcui": [
+    "153971"
+   ],
+   "classes": [
+    {
+     "class_id": "A03BA",
+     "class_name": "Belladonna alkaloids, tertiary amines",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01FA",
+     "class_name": "Anticholinergics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000125",
+     "class_name": "Cholinergic Muscarinic Antagonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175370",
+     "class_name": "Cholinergic Antagonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175574",
+     "class_name": "Anticholinergic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175700",
+     "class_name": "Cholinergic Muscarinic Antagonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "sodium bicarbonate": {
+   "drug": "sodium bicarbonate",
+   "rxcui": [
+    "36676"
+   ],
+   "classes": [
+    {
+     "class_id": "B05CB",
+     "class_name": "Salt solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05XA",
+     "class_name": "Electrolyte solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  },
+  "dexmedetomidine hydrochloride": {
+   "drug": "dexmedetomidine hydrochloride",
+   "rxcui": [
+    "228054"
+   ],
+   "classes": [
+    {
+     "class_id": "N05CM",
+     "class_name": "Other hypnotics and sedatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000009918",
+     "class_name": "Adrenergic alpha2-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175554",
+     "class_name": "Central alpha-2 Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175975",
+     "class_name": "General Anesthesia",
+     "class_type": "PE",
+     "rela": "has_pe"
+    }
+   ]
+  },
+  "propofol": {
+   "drug": "propofol",
+   "rxcui": [
+    "8782"
+   ],
+   "classes": [
+    {
+     "class_id": "N01AX",
+     "class_name": "Other general anesthetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175681",
+     "class_name": "General Anesthetic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000175975",
+     "class_name": "General Anesthesia",
+     "class_type": "PE",
+     "rela": "has_pe"
+    }
+   ]
+  },
+  "midazolam": {
+   "drug": "midazolam",
+   "rxcui": [
+    "6960"
+   ],
+   "classes": [
+    {
+     "class_id": "N05CD",
+     "class_name": "Benzodiazepine derivatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D001569",
+     "class_name": "Benzodiazepines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175694",
+     "class_name": "Benzodiazepine",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "lorazepam": {
+   "drug": "lorazepam",
+   "rxcui": [
+    "6470"
+   ],
+   "classes": [
+    {
+     "class_id": "N05BA",
+     "class_name": "Benzodiazepine derivatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D001569",
+     "class_name": "Benzodiazepines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175694",
+     "class_name": "Benzodiazepine",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "fentanyl citrate": {
+   "drug": "fentanyl citrate",
+   "rxcui": [
+    "142436"
+   ],
+   "classes": [
+    {
+     "class_id": "N01AH",
+     "class_name": "Opioid anesthetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N02AB",
+     "class_name": "Phenylpiperidine derivatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175684",
+     "class_name": "Full Opioid Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175690",
+     "class_name": "Opioid Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "morphine sulfate": {
+   "drug": "morphine sulfate",
+   "rxcui": [
+    "30236"
+   ],
+   "classes": [
+    {
+     "class_id": "N02AA",
+     "class_name": "Natural opium alkaloids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175684",
+     "class_name": "Full Opioid Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175690",
+     "class_name": "Opioid Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "hydromorphone hydrochloride": {
+   "drug": "hydromorphone hydrochloride",
+   "rxcui": [
+    "203177"
+   ],
+   "classes": [
+    {
+     "class_id": "N02AA",
+     "class_name": "Natural opium alkaloids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175684",
+     "class_name": "Full Opioid Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175690",
+     "class_name": "Opioid Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "methylphenidate hydrochloride": {
+   "drug": "methylphenidate hydrochloride",
+   "rxcui": [
+    "203188"
+   ],
+   "classes": [
+    {
+     "class_id": "N06BA",
+     "class_name": "Centrally acting sympathomimetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175729",
+     "class_name": "Central Nervous System Stimulation",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175739",
+     "class_name": "Central Nervous System Stimulant",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate and amphetamine sulfate": {
+   "drug": "dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate and amphetamine sulfate",
+   "rxcui": [
+    "221088"
+   ],
+   "classes": [
+    {
+     "class_id": "N06BA",
+     "class_name": "Centrally acting sympathomimetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175729",
+     "class_name": "Central Nervous System Stimulation",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175739",
+     "class_name": "Central Nervous System Stimulant",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "lisdexamfetamine dimesylate": {
+   "drug": "lisdexamfetamine dimesylate",
+   "rxcui": [
+    "673579"
+   ],
+   "classes": [
+    {
+     "class_id": "N06BA",
+     "class_name": "Centrally acting sympathomimetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175729",
+     "class_name": "Central Nervous System Stimulation",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175739",
+     "class_name": "Central Nervous System Stimulant",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "atomoxetine": {
+   "drug": "atomoxetine",
+   "rxcui": [
+    "38400"
+   ],
+   "classes": [
+    {
+     "class_id": "N06BA",
+     "class_name": "Centrally acting sympathomimetics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000102",
+     "class_name": "Norepinephrine Uptake Inhibitors",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175695",
+     "class_name": "Norepinephrine Reuptake Inhibitor",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "guanfacine": {
+   "drug": "guanfacine",
+   "rxcui": [
+    "40114"
+   ],
+   "classes": [
+    {
+     "class_id": "C02AC",
+     "class_name": "Imidazoline receptor agonists",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000009918",
+     "class_name": "Adrenergic alpha2-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175554",
+     "class_name": "Central alpha-2 Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "semaglutide": {
+   "drug": "semaglutide",
+   "rxcui": [
+    "1991302"
+   ],
+   "classes": [
+    {
+     "class_id": "A10BJ",
+     "class_name": "Glucagon-like peptide-1 (GLP-1) analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D052216",
+     "class_name": "Glucagon-Like Peptide 1",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000020058",
+     "class_name": "Glucagon-like Peptide-1 (GLP-1) Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000178480",
+     "class_name": "GLP-1 Receptor Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "liraglutide": {
+   "drug": "liraglutide",
+   "rxcui": [
+    "475968"
+   ],
+   "classes": [
+    {
+     "class_id": "A10AE",
+     "class_name": "Insulins and analogues for injection, long-acting",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "A10BJ",
+     "class_name": "Glucagon-like peptide-1 (GLP-1) analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D052216",
+     "class_name": "Glucagon-Like Peptide 1",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000020058",
+     "class_name": "Glucagon-like Peptide-1 (GLP-1) Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000178480",
+     "class_name": "GLP-1 Receptor Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "dulaglutide": {
+   "drug": "dulaglutide",
+   "rxcui": [
+    "1551291"
+   ],
+   "classes": [
+    {
+     "class_id": "A10BJ",
+     "class_name": "Glucagon-like peptide-1 (GLP-1) analogues",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D052216",
+     "class_name": "Glucagon-Like Peptide 1",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000020058",
+     "class_name": "Glucagon-like Peptide-1 (GLP-1) Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000178480",
+     "class_name": "GLP-1 Receptor Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "tirzepatide": {
+   "drug": "tirzepatide",
+   "rxcui": [
+    "2601723"
+   ],
+   "classes": [
+    {
+     "class_id": "A10BX",
+     "class_name": "Other blood glucose lowering drugs, excl. insulins",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000000152",
+     "class_name": "G-Protein-linked Receptor Interactions",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000020058",
+     "class_name": "Glucagon-like Peptide-1 (GLP-1) Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000178480",
+     "class_name": "GLP-1 Receptor Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    },
+    {
+     "class_id": "N0000194015",
+     "class_name": "Glucose-dependent Insulinotropic Polypeptide Receptor Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "albuterol sulfate": {
+   "drug": "albuterol sulfate",
+   "rxcui": [
+    "142153"
+   ],
+   "classes": [
+    {
+     "class_id": "R03AC",
+     "class_name": "Selective beta-2-adrenoreceptor agonists",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R03CC",
+     "class_name": "Selective beta-2-adrenoreceptor agonists",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000009922",
+     "class_name": "Adrenergic beta2-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175779",
+     "class_name": "beta2-Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "levalbuterol": {
+   "drug": "levalbuterol",
+   "rxcui": [
+    "237159"
+   ],
+   "classes": [
+    {
+     "class_id": "N0000009922",
+     "class_name": "Adrenergic beta2-Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175779",
+     "class_name": "beta2-Adrenergic Agonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "ipratropium bromide": {
+   "drug": "ipratropium bromide",
+   "rxcui": [
+    "203212"
+   ],
+   "classes": [
+    {
+     "class_id": "R01AX",
+     "class_name": "Other nasal preparations",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R03BB",
+     "class_name": "Anticholinergics",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175370",
+     "class_name": "Cholinergic Antagonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175574",
+     "class_name": "Anticholinergic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "sodium chloride": {
+   "drug": "sodium chloride",
+   "rxcui": [
+    "9863"
+   ],
+   "classes": [
+    {
+     "class_id": "A12CA",
+     "class_name": "Sodium",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05CB",
+     "class_name": "Salt solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05XA",
+     "class_name": "Electrolyte solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  },
+  "lactated ringer's": {
+   "drug": "lactated ringer's",
+   "rxcui": [],
+   "classes": []
+  },
+  "dextrose": {
+   "drug": "dextrose",
+   "rxcui": [
+    "4850"
+   ],
+   "classes": []
+  },
+  "dexamethasone sodium phosphate": {
+   "drug": "dexamethasone sodium phosphate",
+   "rxcui": [
+    "48933"
+   ],
+   "classes": [
+    {
+     "class_id": "A01AC",
+     "class_name": "Corticosteroids for local oral treatment",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05AA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07AB",
+     "class_name": "Corticosteroids, moderately potent (group II)",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07XB",
+     "class_name": "Corticosteroids, moderately potent, other combinations",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D10AA",
+     "class_name": "Corticosteroids, combinations for treatment of acne",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "H02AB",
+     "class_name": "Glucocorticoids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01AD",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01BA",
+     "class_name": "Corticosteroids, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01CB",
+     "class_name": "Corticosteroids/antiinfectives/mydriatics in combination",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S02BA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S03BA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175450",
+     "class_name": "Corticosteroid Hormone Receptor Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175576",
+     "class_name": "Corticosteroid",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "methylprednisolone sodium succinate": {
+   "drug": "methylprednisolone sodium succinate",
+   "rxcui": [
+    "203189"
+   ],
+   "classes": [
+    {
+     "class_id": "D07AA",
+     "class_name": "Corticosteroids, weak (group I)",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D10AA",
+     "class_name": "Corticosteroids, combinations for treatment of acne",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "H02AB",
+     "class_name": "Glucocorticoids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175450",
+     "class_name": "Corticosteroid Hormone Receptor Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175576",
+     "class_name": "Corticosteroid",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "hydrocortisone sodium succinate": {
+   "drug": "hydrocortisone sodium succinate",
+   "rxcui": [
+    "235483"
+   ],
+   "classes": [
+    {
+     "class_id": "A01AC",
+     "class_name": "Corticosteroids for local oral treatment",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "A07EA",
+     "class_name": "Corticosteroids acting locally",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05AA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07AA",
+     "class_name": "Corticosteroids, weak (group I)",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07XA",
+     "class_name": "Corticosteroids, weak, other combinations",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "H02AB",
+     "class_name": "Glucocorticoids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01BA",
+     "class_name": "Corticosteroids, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01CB",
+     "class_name": "Corticosteroids/antiinfectives/mydriatics in combination",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S02BA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175576",
+     "class_name": "Corticosteroid",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "prednisolone": {
+   "drug": "prednisolone",
+   "rxcui": [
+    "8638"
+   ],
+   "classes": [
+    {
+     "class_id": "A01AC",
+     "class_name": "Corticosteroids for local oral treatment",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "A07EA",
+     "class_name": "Corticosteroids acting locally",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C05AA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07AA",
+     "class_name": "Corticosteroids, weak (group I)",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D07XA",
+     "class_name": "Corticosteroids, weak, other combinations",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "H02AB",
+     "class_name": "Glucocorticoids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R01AD",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01BA",
+     "class_name": "Corticosteroids, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S01CB",
+     "class_name": "Corticosteroids/antiinfectives/mydriatics in combination",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S02BA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "S03BA",
+     "class_name": "Corticosteroids",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175450",
+     "class_name": "Corticosteroid Hormone Receptor Agonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175576",
+     "class_name": "Corticosteroid",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "furosemide": {
+   "drug": "furosemide",
+   "rxcui": [
+    "4603"
+   ],
+   "classes": [
+    {
+     "class_id": "C03CB",
+     "class_name": "Sulfonamides and potassium in combination",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C03CA",
+     "class_name": "Sulfonamides, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175366",
+     "class_name": "Increased Diuresis at Loop of Henle",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175590",
+     "class_name": "Loop Diuretic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "bumetanide": {
+   "drug": "bumetanide",
+   "rxcui": [
+    "1808"
+   ],
+   "classes": [
+    {
+     "class_id": "C03CA",
+     "class_name": "Sulfonamides, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "C03CB",
+     "class_name": "Sulfonamides and potassium in combination",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175366",
+     "class_name": "Increased Diuresis at Loop of Henle",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175590",
+     "class_name": "Loop Diuretic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "torsemide": {
+   "drug": "torsemide",
+   "rxcui": [
+    "38413"
+   ],
+   "classes": [
+    {
+     "class_id": "C03CA",
+     "class_name": "Sulfonamides, plain",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175366",
+     "class_name": "Increased Diuresis at Loop of Henle",
+     "class_type": "PE",
+     "rela": "has_pe"
+    },
+    {
+     "class_id": "N0000175590",
+     "class_name": "Loop Diuretic",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "ondansetron": {
+   "drug": "ondansetron",
+   "rxcui": [
+    "26225"
+   ],
+   "classes": [
+    {
+     "class_id": "A04AA",
+     "class_name": "Serotonin (5HT3) antagonists",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175817",
+     "class_name": "Serotonin 3 Receptor Antagonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175818",
+     "class_name": "Serotonin-3 Receptor Antagonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "promethazine hydrochloride": {
+   "drug": "promethazine hydrochloride",
+   "rxcui": [
+    "142445"
+   ],
+   "classes": [
+    {
+     "class_id": "D04AA",
+     "class_name": "Antihistamines for topical use",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "R06AD",
+     "class_name": "Phenothiazine derivatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D010640",
+     "class_name": "Phenothiazines",
+     "class_type": "CHEM",
+     "rela": "has_chemical_structure"
+    },
+    {
+     "class_id": "N0000175746",
+     "class_name": "Phenothiazine",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "metoclopramide": {
+   "drug": "metoclopramide",
+   "rxcui": [
+    "6915"
+   ],
+   "classes": [
+    {
+     "class_id": "A03FA",
+     "class_name": "Propulsives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "N0000175799",
+     "class_name": "Dopamine D2 Antagonists",
+     "class_type": "MOA",
+     "rela": "has_moa"
+    },
+    {
+     "class_id": "N0000175800",
+     "class_name": "Dopamine-2 Receptor Antagonist",
+     "class_type": "EPC",
+     "rela": "has_epc"
+    }
+   ]
+  },
+  "potassium chloride": {
+   "drug": "potassium chloride",
+   "rxcui": [
+    "8591"
+   ],
+   "classes": [
+    {
+     "class_id": "A12BA",
+     "class_name": "Potassium",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05XA",
+     "class_name": "Electrolyte solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  },
+  "magnesium sulfate": {
+   "drug": "magnesium sulfate",
+   "rxcui": [
+    "6585"
+   ],
+   "classes": [
+    {
+     "class_id": "A06AD",
+     "class_name": "Osmotically acting laxatives",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "A12CC",
+     "class_name": "Magnesium",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05XA",
+     "class_name": "Electrolyte solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D11AX",
+     "class_name": "Other dermatologicals",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "V04CC",
+     "class_name": "Tests for bile duct patency",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  },
+  "calcium gluconate": {
+   "drug": "calcium gluconate",
+   "rxcui": [
+    "1908"
+   ],
+   "classes": [
+    {
+     "class_id": "A12AA",
+     "class_name": "Calcium",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "B05XA",
+     "class_name": "Electrolyte solutions",
+     "class_type": "ATC1-4",
+     "rela": ""
+    },
+    {
+     "class_id": "D11AX",
+     "class_name": "Other dermatologicals",
+     "class_type": "ATC1-4",
+     "rela": ""
+    }
+   ]
+  }
+ },
+ "class_members": {
+  "ATC1-4|L01XA": [
+   "carboplatin",
+   "cisplatin",
+   "oxaliplatin",
+   "satraplatin"
+  ],
+  "EPC|N0000175413": [
+   "carboplatin",
+   "cisplatin",
+   "oxaliplatin"
+  ],
+  "ATC1-4|L01BA": [
+   "methotrexate",
+   "pemetrexed",
+   "pralatrexate",
+   "raltitrexed"
+  ],
+  "ATC1-4|L04AX": [
+   "azathioprine",
+   "dimethyl fumarate",
+   "diroximel fumarate",
+   "lenalidomide",
+   "methotrexate",
+   "monomethyl fumarate",
+   "pirfenidone",
+   "pomalidomide",
+   "thalidomide"
+  ],
+  "EPC|N0000175584": [
+   "methotrexate",
+   "pemetrexed",
+   "pralatrexate"
+  ],
+  "ATC1-4|L01BC": [
+   "azacitidine",
+   "capecitabine",
+   "cytarabine",
+   "decitabine",
+   "floxuridine",
+   "fluorouracil",
+   "gemcitabine",
+   "tegafur"
+  ],
+  "EPC|N0000175595": [
+   "azacitidine",
+   "capecitabine",
+   "clofarabine",
+   "cytarabine",
+   "decitabine",
+   "fludarabine",
+   "fluorouracil",
+   "gemcitabine",
+   "nelarabine",
+   "pentostatin",
+   "trifluridine"
+  ],
+  "ATC1-4|A02BD": [],
+  "ATC1-4|J01CA": [
+   "amdinocillin",
+   "amdinocillin pivoxil",
+   "amoxicillin",
+   "ampicillin",
+   "azlocillin",
+   "bacampicillin",
+   "carbenicillin",
+   "hetacillin",
+   "methampicillin",
+   "mezlocillin",
+   "piperacillin",
+   "pivampicillin",
+   "sulbenicillin",
+   "talampicillin",
+   "temocillin",
+   "ticarcillin"
+  ],
+  "EPC|N0000175497": [
+   "ampicillin",
+   "dicloxacillin",
+   "nafcillin",
+   "oxacillin",
+   "penicillin G",
+   "penicillin V",
+   "ticarcillin"
+  ],
+  "ATC1-4|J01CE": [
+   "azidocillin",
+   "penicillin G",
+   "penicillin V",
+   "phenethicillin",
+   "propicillin"
+  ],
+  "ATC1-4|J01DB": [
+   "cefadroxil",
+   "cefatrizine",
+   "cefazolin",
+   "cephalexin",
+   "cephaloridine",
+   "cephalothin",
+   "cephapirin",
+   "cephradine"
+  ],
+  "EPC|N0000175488": [
+   "cefazolin",
+   "cefdinir",
+   "cefditoren",
+   "cefepime",
+   "cefiderocol",
+   "cefotaxime",
+   "cefotetan",
+   "cefoxitin",
+   "cefpodoxime",
+   "cefprozil",
+   "ceftaroline",
+   "ceftibuten",
+   "ceftizoxime",
+   "ceftobiprole",
+   "ceftolozane",
+   "ceftriaxone",
+   "cefuroxime"
+  ],
+  "ATC1-4|J01DC": [
+   "cefaclor",
+   "cefamandole",
+   "cefmetazole",
+   "cefonicid",
+   "ceforanide",
+   "cefotetan",
+   "cefotiam",
+   "cefoxitin",
+   "cefprozil",
+   "cefuroxime",
+   "loracarbef"
+  ],
+  "ATC1-4|S01AA": [
+   "amikacin",
+   "ampicillin",
+   "azithromycin",
+   "bacitracin",
+   "cefuroxime",
+   "chloramphenicol",
+   "chlortetracycline",
+   "dibekacin",
+   "dihydrostreptomycin",
+   "erythromycin",
+   "framycetin",
+   "gentamicin",
+   "kanamycin",
+   "micronomicin",
+   "natamycin",
+   "neomycin",
+   "netilmicin",
+   "oxytetracycline",
+   "penicillin G",
+   "polymyxin B",
+   "rifamycin SV",
+   "tetracycline",
+   "tobramycin",
+   "tyrothricin",
+   "vancomycin"
+  ],
+  "ATC1-4|J01DD": [
+   "cefdinir",
+   "cefditoren",
+   "cefetamet",
+   "cefixime",
+   "cefodizime",
+   "cefoperazone",
+   "cefotaxime",
+   "cefpodoxime",
+   "cefsulodin",
+   "ceftazidime",
+   "ceftibuten",
+   "ceftizoxime",
+   "ceftriaxone",
+   "moxalactam"
+  ],
+  "ATC1-4|J01FA": [
+   "azithromycin",
+   "clarithromycin",
+   "dirithromycin",
+   "erythromycin",
+   "josamycin",
+   "midecamycin",
+   "miocamycin",
+   "oleandomycin",
+   "roxithromycin",
+   "spiramycin",
+   "telithromycin",
+   "troleandomycin"
+  ],
+  "EPC|N0000175935": [
+   "azithromycin",
+   "clarithromycin",
+   "erythromycin"
+  ],
+  "ATC1-4|A01AB": [
+   "amphotericin B",
+   "chlorhexidine",
+   "chlortetracycline",
+   "clotrimazole",
+   "domiphen",
+   "doxycycline",
+   "hexetidine",
+   "hydrogen peroxide",
+   "metronidazole",
+   "miconazole",
+   "minocycline",
+   "natamycin",
+   "neomycin",
+   "octenidine",
+   "oxyquinoline",
+   "oxytetracycline",
+   "polynoxylin",
+   "sodium perborate",
+   "tetracycline",
+   "tibezonium iodide"
+  ],
+  "ATC1-4|J01AA": [
+   "chlortetracycline",
+   "clomocycline",
+   "demeclocycline",
+   "doxycycline",
+   "eravacycline",
+   "lymecycline",
+   "methacycline",
+   "minocycline",
+   "omadacycline",
+   "oxytetracycline",
+   "rolitetracycline",
+   "sarecycline",
+   "tetracycline",
+   "tigecycline"
+  ],
+  "EPC|N0000175882": [
+   "demeclocycline",
+   "doxycycline",
+   "eravacycline",
+   "minocycline",
+   "omadacycline",
+   "sarecycline",
+   "tetracycline",
+   "tigecycline"
+  ],
+  "ATC1-4|D10AF": [
+   "chloramphenicol",
+   "clindamycin",
+   "erythromycin",
+   "meclocycline",
+   "minocycline",
+   "sulfacetamide"
+  ],
+  "ATC1-4|G01AA": [
+   "amphotericin B",
+   "chloramphenicol",
+   "clindamycin",
+   "natamycin",
+   "nystatin",
+   "oxytetracycline"
+  ],
+  "ATC1-4|J01FF": [
+   "clindamycin",
+   "lincomycin"
+  ],
+  "EPC|N0000175443": [
+   "clindamycin"
+  ],
+  "ATC1-4|A07AA": [
+   "amphotericin B",
+   "colistin",
+   "fidaxomicin",
+   "kanamycin",
+   "natamycin",
+   "neomycin",
+   "nystatin",
+   "paromomycin",
+   "polymyxin B",
+   "rifamycin SV",
+   "rifaximin",
+   "streptomycin",
+   "vancomycin"
+  ],
+  "ATC1-4|J01XA": [
+   "dalbavancin",
+   "oritavancin",
+   "teicoplanin",
+   "telavancin",
+   "vancomycin"
+  ],
+  "EPC|N0000175491": [
+   "vancomycin"
+  ],
+  "ATC1-4|B01AB": [
+   "antithrombin III",
+   "bemiparin",
+   "dalteparin",
+   "danaparoid",
+   "enoxaparin",
+   "heparin",
+   "nadroparin",
+   "parnaparin",
+   "reviparin",
+   "tinzaparin"
+  ],
+  "ATC1-4|C05BA": [
+   "heparin"
+  ],
+  "ATC1-4|S01XA": [
+   "acetylcysteine",
+   "alteplase",
+   "aluminum potassium sulfate",
+   "ascorbic acid",
+   "avacincaptad pegol",
+   "cenegermin",
+   "cyclosporine",
+   "cysteamine",
+   "dexpanthenol",
+   "ethylmorphine",
+   "heparin",
+   "inosine",
+   "lifitegrast",
+   "nandrolone",
+   "ocriplasmin",
+   "pegcetacoplan",
+   "potassium iodide",
+   "riboflavin",
+   "sirolimus",
+   "varenicline",
+   "vitamin A",
+   "voretigene neparvovec"
+  ],
+  "EPC|N0000175586": [
+   "dalteparin",
+   "enoxaparin"
+  ],
+  "ATC1-4|B01AX": [
+   "caplacizumab",
+   "defibrotide",
+   "fondaparinux"
+  ],
+  "EPC|N0000175637": [
+   "apixaban",
+   "edoxaban",
+   "fondaparinux",
+   "rivaroxaban"
+  ],
+  "EPC|N0000175980": [
+   "argatroban",
+   "bivalirudin",
+   "dalteparin",
+   "desirudin",
+   "edetic acid"
+  ],
+  "ATC1-4|C01BB": [
+   "aprindine",
+   "lidocaine",
+   "mexiletine",
+   "tocainide"
+  ],
+  "ATC1-4|C05AD": [
+   "benzocaine",
+   "dibucaine",
+   "lidocaine",
+   "pramoxine",
+   "procaine",
+   "tetracaine"
+  ],
+  "ATC1-4|D04AB": [
+   "benoxinate",
+   "benzocaine",
+   "dibucaine",
+   "lidocaine",
+   "pramoxine",
+   "tetracaine"
+  ],
+  "ATC1-4|N01BB": [
+   "articaine",
+   "bupivacaine",
+   "dibucaine",
+   "etidocaine",
+   "levobupivacaine",
+   "lidocaine",
+   "mepivacaine",
+   "prilocaine",
+   "ropivacaine"
+  ],
+  "ATC1-4|R02AD": [
+   "ambroxol",
+   "benzocaine",
+   "cocaine",
+   "dyclonine",
+   "lidocaine"
+  ],
+  "ATC1-4|S01HA": [
+   "benoxinate",
+   "chloroprocaine",
+   "cocaine",
+   "dibucaine",
+   "lidocaine",
+   "procaine",
+   "proparacaine",
+   "tetracaine"
+  ],
+  "ATC1-4|S02DA": [
+   "antipyrine",
+   "cocaine",
+   "dibucaine",
+   "lidocaine"
+  ],
+  "EPC|N0000175426": [
+   "amiodarone",
+   "disopyramide",
+   "dofetilide",
+   "dronedarone",
+   "flecainide",
+   "ibutilide",
+   "lidocaine",
+   "mexiletine",
+   "procainamide",
+   "propafenone",
+   "quinidine",
+   "sotalol"
+  ],
+  "EPC|N0000175682": [
+   "articaine",
+   "bupivacaine",
+   "lidocaine",
+   "mepivacaine",
+   "prilocaine",
+   "ropivacaine"
+  ],
+  "ATC1-4|A01AD": [
+   "adrenalone",
+   "amlexanox",
+   "aspirin",
+   "becaplermin",
+   "benzydamine",
+   "epinephrine"
+  ],
+  "ATC1-4|B02BC": [
+   "adrenalone",
+   "calcium alginate",
+   "collagen",
+   "epinephrine",
+   "thrombin"
+  ],
+  "ATC1-4|C01CA": [
+   "arbutamine",
+   "cafedrine",
+   "dobutamine",
+   "dopamine",
+   "dopexamine",
+   "droxidopa",
+   "ephedrine",
+   "epinephrine",
+   "etilefrine",
+   "fenoldopam",
+   "gepefrine",
+   "ibopamine",
+   "isoproterenol",
+   "mephentermine",
+   "metaraminol",
+   "methoxamine",
+   "midodrine",
+   "norepinephrine",
+   "norfenefrine",
+   "octopamine",
+   "phenylephrine",
+   "synephrine",
+   "theodrenaline"
+  ],
+  "ATC1-4|R01AA": [
+   "cyclopentamine",
+   "ephedrine",
+   "epinephrine",
+   "fenoxazoline",
+   "indanazoline",
+   "naphazoline",
+   "oxymetazoline",
+   "phenylephrine",
+   "tetrahydrozoline",
+   "tramazoline",
+   "xylometazoline"
+  ],
+  "ATC1-4|R03AA": [
+   "epinephrine"
+  ],
+  "ATC1-4|S01EA": [
+   "apraclonidine",
+   "brimonidine",
+   "clonidine",
+   "dipivefrin",
+   "epinephrine"
+  ],
+  "EPC|N0000175552": [
+   "apraclonidine",
+   "brimonidine",
+   "clonidine",
+   "dexmedetomidine",
+   "ephedrine",
+   "epinephrine",
+   "guanabenz",
+   "guanfacine",
+   "midodrine",
+   "phenylephrine",
+   "pseudoephedrine",
+   "tizanidine"
+  ],
+  "EPC|N0000175555": [
+   "albuterol",
+   "arformoterol",
+   "dobutamine",
+   "ephedrine",
+   "epinephrine",
+   "formoterol",
+   "isoproterenol",
+   "levalbuterol",
+   "mirabegron",
+   "olodaterol",
+   "salmeterol",
+   "vibegron",
+   "vilanterol"
+  ],
+  "EPC|N0000175570": [
+   "dopamine",
+   "epinephrine",
+   "norepinephrine"
+  ],
+  "ATC1-4|C05AX": [
+   "phenylephrine",
+   "tribenoside"
+  ],
+  "ATC1-4|R01AB": [
+   "ephedrine",
+   "naphazoline",
+   "oxymetazoline",
+   "phenylephrine",
+   "tetrahydrozoline",
+   "xylometazoline"
+  ],
+  "ATC1-4|R01BA": [
+   "phenylephrine",
+   "phenylpropanolamine",
+   "pseudoephedrine"
+  ],
+  "ATC1-4|S01FB": [
+   "ephedrine",
+   "ibopamine",
+   "phenylephrine"
+  ],
+  "ATC1-4|S01GA": [
+   "brimonidine",
+   "naphazoline",
+   "oxymetazoline",
+   "phenylephrine",
+   "synephrine",
+   "tetrahydrozoline",
+   "xylometazoline"
+  ],
+  "EPC|N0000186105": [
+   "phenylephrine"
+  ],
+  "ATC1-4|A03BA": [
+   "atropine",
+   "hyoscyamine"
+  ],
+  "ATC1-4|S01FA": [
+   "atropine",
+   "cyclopentolate",
+   "homatropine",
+   "methscopolamine",
+   "scopolamine",
+   "tropicamide"
+  ],
+  "EPC|N0000175574": [
+   "aclidinium",
+   "atropine",
+   "benztropine",
+   "clidinium",
+   "dicyclomine",
+   "glycopyrronium",
+   "ipratropium",
+   "methscopolamine",
+   "revefenacin",
+   "scopolamine",
+   "tiotropium",
+   "tropicamide",
+   "umeclidinium"
+  ],
+  "EPC|N0000175700": [
+   "atropine",
+   "darifenacin",
+   "flavoxate",
+   "glycopyrronium",
+   "homatropine",
+   "oxybutynin",
+   "solifenacin",
+   "tolterodine",
+   "trospium"
+  ],
+  "ATC1-4|B05CB": [
+   "magnesium citrate",
+   "sodium bicarbonate",
+   "sodium chloride",
+   "sodium citrate"
+  ],
+  "ATC1-4|B05XA": [
+   "ammonium chloride",
+   "calcium chloride",
+   "calcium gluconate",
+   "hydrochloric acid",
+   "magnesium chloride",
+   "magnesium phosphate",
+   "magnesium sulfate",
+   "potassium acetate",
+   "potassium chloride",
+   "potassium lactate",
+   "sodium acetate",
+   "sodium bicarbonate",
+   "sodium chloride",
+   "sodium phosphate",
+   "zinc chloride",
+   "zinc sulfate"
+  ],
+  "ATC1-4|N05CM": [
+   "carbromal",
+   "chlormethiazole",
+   "dexmedetomidine",
+   "ethchlorvynol",
+   "methaqualone",
+   "niaprazine",
+   "propiomazine",
+   "scopolamine",
+   "triclofos",
+   "valerian root extract"
+  ],
+  "EPC|N0000175554": [
+   "clonidine",
+   "dexmedetomidine",
+   "guanabenz",
+   "guanfacine",
+   "tizanidine"
+  ],
+  "ATC1-4|N01AX": [
+   "alfaxalone",
+   "esketamine",
+   "etomidate",
+   "ketamine",
+   "nitrous oxide",
+   "propanidid",
+   "propofol",
+   "xenon"
+  ],
+  "EPC|N0000175681": [
+   "desflurane",
+   "etomidate",
+   "isoflurane",
+   "ketamine",
+   "propofol",
+   "sevoflurane"
+  ],
+  "ATC1-4|N05CD": [
+   "brotizolam",
+   "estazolam",
+   "flunitrazepam",
+   "flurazepam",
+   "lormetazepam",
+   "midazolam",
+   "nitrazepam",
+   "quazepam",
+   "remimazolam",
+   "temazepam",
+   "triazolam",
+   "triazulenone"
+  ],
+  "EPC|N0000175694": [
+   "alprazolam",
+   "chlordiazepoxide",
+   "clobazam",
+   "clonazepam",
+   "diazepam",
+   "estazolam",
+   "flurazepam",
+   "lorazepam",
+   "midazolam",
+   "oxazepam",
+   "quazepam",
+   "temazepam",
+   "triazolam"
+  ],
+  "ATC1-4|N05BA": [
+   "alprazolam",
+   "bromazepam",
+   "chlordiazepoxide",
+   "clobazam",
+   "clotiazepam",
+   "cloxazolam",
+   "diazepam",
+   "ethyl loflazepate",
+   "halazepam",
+   "ketazolam",
+   "lorazepam",
+   "medazepam",
+   "nordazepam",
+   "oxazepam",
+   "prazepam",
+   "tofisopam"
+  ],
+  "ATC1-4|N01AH": [
+   "alfentanil",
+   "anileridine",
+   "fentanyl",
+   "phenoperidine",
+   "remifentanil",
+   "sufentanil"
+  ],
+  "ATC1-4|N02AB": [
+   "fentanyl",
+   "meperidine"
+  ],
+  "EPC|N0000175690": [
+   "alfentanil",
+   "buprenorphine",
+   "difelikefalin",
+   "dihydrocodeine",
+   "fentanyl",
+   "hydrocodone",
+   "hydromorphone",
+   "levorphanol",
+   "loperamide",
+   "meperidine",
+   "methadone",
+   "morphine",
+   "oxycodone",
+   "oxymorphone",
+   "propoxyphene",
+   "remifentanil",
+   "sufentanil",
+   "tapentadol",
+   "tramadol"
+  ],
+  "ATC1-4|N02AA": [
+   "dihydrocodeine",
+   "hydromorphone",
+   "morphine",
+   "opium",
+   "oxycodone",
+   "oxymorphone",
+   "papaveretum"
+  ],
+  "ATC1-4|N06BA": [
+   "amphetamine",
+   "armodafinil",
+   "atomoxetine",
+   "dexmethylphenidate",
+   "dextroamphetamine",
+   "fenethylline",
+   "fenozolone",
+   "lisdexamfetamine",
+   "methamphetamine",
+   "methylphenidate",
+   "modafinil",
+   "pemoline",
+   "solriamfetol"
+  ],
+  "EPC|N0000175739": [
+   "amphetamine",
+   "caffeine",
+   "dexmethylphenidate",
+   "dextroamphetamine",
+   "lisdexamfetamine",
+   "methamphetamine",
+   "methylphenidate"
+  ],
+  "EPC|N0000175695": [
+   "atomoxetine",
+   "viloxazine"
+  ],
+  "ATC1-4|C02AC": [
+   "clonidine",
+   "guanfacine",
+   "moxonidine",
+   "rilmenidine"
+  ],
+  "ATC1-4|A10BJ": [
+   "albiglutide",
+   "dulaglutide",
+   "exenatide",
+   "liraglutide",
+   "lixisenatide",
+   "semaglutide"
+  ],
+  "EPC|N0000178480": [
+   "dulaglutide",
+   "exenatide",
+   "liraglutide",
+   "lixisenatide",
+   "orforglipron",
+   "semaglutide",
+   "tirzepatide"
+  ],
+  "ATC1-4|A10AE": [
+   "insulin degludec",
+   "insulin detemir",
+   "insulin glargine",
+   "insulin icodec",
+   "insulin, regular, human",
+   "insulin, regular, pork"
+  ],
+  "ATC1-4|A10BX": [
+   "benfluorex",
+   "guar gum",
+   "nateglinide",
+   "pramlintide",
+   "repaglinide",
+   "tirzepatide"
+  ],
+  "EPC|N0000194015": [
+   "tirzepatide"
+  ],
+  "ATC1-4|R03AC": [
+   "albuterol",
+   "bitolterol",
+   "clenbuterol",
+   "fenoterol",
+   "formoterol",
+   "hexoprenaline",
+   "indacaterol",
+   "isoetharine",
+   "olodaterol",
+   "pirbuterol",
+   "procaterol",
+   "reproterol",
+   "rimiterol",
+   "salmeterol",
+   "terbutaline",
+   "tulobuterol"
+  ],
+  "ATC1-4|R03CC": [
+   "albuterol",
+   "bambuterol",
+   "clenbuterol",
+   "fenoterol",
+   "formoterol",
+   "hexoprenaline",
+   "isoetharine",
+   "pirbuterol",
+   "procaterol",
+   "reproterol",
+   "terbutaline",
+   "tulobuterol"
+  ],
+  "EPC|N0000175779": [
+   "albuterol",
+   "arformoterol",
+   "formoterol",
+   "levalbuterol",
+   "olodaterol",
+   "salmeterol",
+   "vilanterol"
+  ],
+  "ATC1-4|R01AX": [
+   "framycetin",
+   "hexamidine",
+   "mupirocin",
+   "vitamin A"
+  ],
+  "ATC1-4|R03BB": [
+   "revefenacin"
+  ],
+  "ATC1-4|A12CA": [
+   "sodium chloride",
+   "sodium sulfate"
+  ],
+  "ATC1-4|A01AC": [
+   "dexamethasone",
+   "hydrocortisone",
+   "prednisolone",
+   "triamcinolone"
+  ],
+  "ATC1-4|C05AA": [
+   "betamethasone",
+   "dexamethasone",
+   "fluocinonide",
+   "fluocortolone",
+   "fluorometholone",
+   "hydrocortisone",
+   "prednisolone",
+   "triamcinolone"
+  ],
+  "ATC1-4|D07AB": [
+   "alclometasone",
+   "clobetasone",
+   "clocortolone",
+   "desonide",
+   "dexamethasone",
+   "flumethasone",
+   "fluorometholone",
+   "fluprednidene",
+   "triamcinolone"
+  ],
+  "ATC1-4|D07XB": [
+   "dexamethasone",
+   "flumethasone",
+   "fluorometholone",
+   "fluprednidene",
+   "triamcinolone"
+  ],
+  "ATC1-4|D10AA": [
+   "dexamethasone",
+   "fluorometholone",
+   "methylprednisolone"
+  ],
+  "ATC1-4|H02AB": [
+   "betamethasone",
+   "cloprednol",
+   "cortisone",
+   "cortivazol",
+   "deflazacort",
+   "dexamethasone",
+   "fluocortolone",
+   "hydrocortisone",
+   "meprednisone",
+   "methylprednisolone",
+   "paramethasone",
+   "prednisolone",
+   "prednisone",
+   "prednylidene",
+   "rimexolone",
+   "triamcinolone",
+   "vamorolone"
+  ],
+  "ATC1-4|R01AD": [
+   "beclomethasone",
+   "betamethasone",
+   "budesonide",
+   "ciclesonide",
+   "dexamethasone",
+   "flunisolide",
+   "fluticasone",
+   "mometasone",
+   "prednisolone",
+   "tixocortol",
+   "triamcinolone"
+  ],
+  "ATC1-4|S01BA": [
+   "alclometasone",
+   "betamethasone",
+   "clobetasol",
+   "clobetasone",
+   "cortisone",
+   "desonide",
+   "dexamethasone",
+   "difluprednate",
+   "fluorometholone",
+   "hydrocortisone",
+   "loteprednol",
+   "medrysone",
+   "prednisolone",
+   "rimexolone",
+   "triamcinolone"
+  ],
+  "ATC1-4|S01CB": [
+   "betamethasone",
+   "dexamethasone",
+   "fluorometholone",
+   "hydrocortisone",
+   "prednisolone"
+  ],
+  "ATC1-4|S02BA": [
+   "betamethasone",
+   "dexamethasone",
+   "hydrocortisone",
+   "prednisolone"
+  ],
+  "ATC1-4|S03BA": [
+   "betamethasone",
+   "dexamethasone",
+   "prednisolone"
+  ],
+  "EPC|N0000175576": [
+   "alclometasone",
+   "amcinonide",
+   "beclomethasone",
+   "betamethasone",
+   "budesonide",
+   "clobetasol",
+   "clocortolone",
+   "cortisone",
+   "deflazacort",
+   "desonide",
+   "desoximetasone",
+   "dexamethasone",
+   "diflorasone",
+   "fluocinonide",
+   "fluorometholone",
+   "flurandrenolide",
+   "fluticasone",
+   "halcinonide",
+   "halobetasol",
+   "hydrocortisone",
+   "loteprednol",
+   "medrysone",
+   "methylprednisolone",
+   "mometasone",
+   "prednisolone",
+   "prednisone",
+   "triamcinolone",
+   "vamorolone"
+  ],
+  "ATC1-4|D07AA": [
+   "hydrocortisone",
+   "methylprednisolone",
+   "prednisolone"
+  ],
+  "ATC1-4|A07EA": [
+   "beclomethasone",
+   "betamethasone",
+   "budesonide",
+   "hydrocortisone",
+   "prednisolone",
+   "prednisone",
+   "tixocortol"
+  ],
+  "ATC1-4|D07XA": [
+   "hydrocortisone",
+   "prednisolone"
+  ],
+  "ATC1-4|C03CB": [],
+  "ATC1-4|C03CA": [
+   "bumetanide",
+   "furosemide",
+   "piretanide",
+   "torsemide"
+  ],
+  "EPC|N0000175590": [
+   "bumetanide",
+   "furosemide",
+   "torsemide"
+  ],
+  "ATC1-4|A04AA": [
+   "dolasetron",
+   "granisetron",
+   "ondansetron",
+   "palonosetron",
+   "tropisetron"
+  ],
+  "EPC|N0000175818": [
+   "alosetron",
+   "dolasetron",
+   "granisetron",
+   "ondansetron",
+   "palonosetron"
+  ],
+  "ATC1-4|D04AA": [
+   "bamipine",
+   "chloropyramine",
+   "chlorphenoxamine",
+   "clemastine",
+   "dimethindene",
+   "diphenhydramine",
+   "isothipendyl",
+   "pheniramine",
+   "promethazine",
+   "pyrilamine",
+   "thonzylamine",
+   "tripelennamine"
+  ],
+  "ATC1-4|R06AD": [
+   "isothipendyl",
+   "mequitazine",
+   "methdilazine",
+   "promethazine",
+   "thiethylperazine",
+   "trimeprazine"
+  ],
+  "EPC|N0000175746": [
+   "chlorpromazine",
+   "fluphenazine",
+   "perphenazine",
+   "prochlorperazine",
+   "promethazine",
+   "thioridazine",
+   "trifluoperazine"
+  ],
+  "ATC1-4|A03FA": [
+   "alizapride",
+   "bromopride",
+   "cinitapride",
+   "cisapride",
+   "clebopride",
+   "domperidone",
+   "metoclopramide",
+   "mosapride"
+  ],
+  "EPC|N0000175800": [
+   "amisulpride",
+   "droperidol",
+   "metoclopramide"
+  ],
+  "ATC1-4|A12BA": [
+   "potassium bicarbonate",
+   "potassium chloride",
+   "potassium citrate",
+   "potassium gluconate"
+  ],
+  "ATC1-4|A06AD": [
+   "lactitol",
+   "lactulose",
+   "magnesium carbonate",
+   "magnesium citrate",
+   "magnesium oxide",
+   "magnesium peroxide",
+   "magnesium sulfate",
+   "mannitol",
+   "pentaerythritol",
+   "polyethylene glycols",
+   "sodium phosphate",
+   "sodium sulfate",
+   "sodium tartrate",
+   "sorbitol"
+  ],
+  "ATC1-4|A12CC": [
+   "magnesium aspartate",
+   "magnesium chloride",
+   "magnesium citrate",
+   "magnesium gluconate",
+   "magnesium lactate",
+   "magnesium orotate",
+   "magnesium oxide",
+   "magnesium sulfate"
+  ],
+  "ATC1-4|D11AX": [
+   "brimonidine",
+   "caffeine",
+   "calcium gluconate",
+   "diclofenac",
+   "eflornithine",
+   "finasteride",
+   "hydrogen peroxide",
+   "hydroquinone",
+   "ivermectin",
+   "lithium succinate",
+   "magnesium sulfate",
+   "mequinol",
+   "minoxidil",
+   "monobenzone",
+   "oxaceprol",
+   "oxymetazoline",
+   "potassium aminobenzoate",
+   "tiratricol",
+   "zinc pyrithione"
+  ],
+  "ATC1-4|V04CC": [
+   "magnesium sulfate",
+   "sincalide",
+   "sorbitol"
+  ],
+  "ATC1-4|A12AA": [
+   "calcium carbonate",
+   "calcium chloride",
+   "calcium citrate",
+   "calcium glubionate",
+   "calcium gluceptate",
+   "calcium gluconate",
+   "calcium lactate",
+   "calcium levulinate",
+   "calcium phosphate"
+  ]
+ }
+}

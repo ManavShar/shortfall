@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+frontend/node_modules/
+frontend/dist/
+
+# runtime data
+backend/app/data/models/
+backend/app/data/raw/
+backend/app/data/outputs/
+backend/app/data/checkpoints.sqlite*
+*.log

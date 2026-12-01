@@ -1,0 +1,56 @@
+# Hand-written retrieval checks. A query passes if any of the top-5 chunk ids starts
+# with one of the expected prefixes.
+- query: carboplatin dose calculation Calvert formula target AUC
+  drug: carboplatin
+  expect: ["fda:carboplatin:dosage"]
+- query: cisplatin contraindications renal impairment hearing
+  drug: cisplatin
+  expect: ["fda:cisplatin:contraindications", "fda:cisplatin:boxed", "fda:cisplatin:warnings"]
+- query: amoxicillin pediatric dosing oral suspension mg/kg
+  drug: amoxicillin
+  expect: ["fda:amoxicillin:dosage"]
+- query: cephalexin cross-sensitivity penicillin allergy
+  drug: cephalexin
+  expect: ["fda:cephalexin:warnings", "fda:cephalexin:contraindications", "fda:cephalexin:precautions"]
+- query: enoxaparin dose adjustment severe renal impairment creatinine clearance below 30
+  drug: enoxaparin sodium
+  expect: ["fda:enoxaparin-sodium:dosage", "fda:enoxaparin-sodium:warnings", "fda:enoxaparin-sodium:populations"]
+- query: heparin shortage status availability
+  expect: ["fda-shortage:heparin"]
+- query: bumetanide equivalent to furosemide potency
+  drug: bumetanide
+  expect: ["fda:bumetanide"]
+- query: dexmedetomidine ICU sedation duration
+  drug: dexmedetomidine hydrochloride
+  expect: ["fda:dexmedetomidine-hydrochloride:dosage", "fda:dexmedetomidine-hydrochloride:indications"]
+- query: which wards are priority P1 for rationing scarce medicines
+  expect: ["KHN-PHA-022:s2"]
+- query: transfer lead time between sites retention buffer
+  expect: ["KHN-PHA-022:s3", "KHN-NET-003:s2"]
+- query: shortage tier days on hand thresholds critical
+  expect: ["KHN-PHA-014:s2"]
+- query: notifications must not be released before approval
+  expect: ["KHN-PHA-014:s5"]
+- query: substitution for amoxicillin suspension during shortage penicillin allergy
+  expect: ["KHN-PHA-031:s3"]
+- query: amoxicillin access group antibiotic community acquired pneumonia children dose
+  sources: [who_aware]
+  expect: ["who-aware:"]
+- query: essential medicines list platinum compounds cytotoxic medicines
+  sources: [who_eml]
+  expect: ["who-eml:"]
+- query: methylphenidate extended release drug interactions MAO inhibitors
+  drug: methylphenidate hydrochloride
+  expect: ["fda:methylphenidate-hydrochloride:contraindications", "fda:methylphenidate-hydrochloride:interactions", "fda:methylphenidate-hydrochloride:warnings"]
+- query: liraglutide pancreatitis thyroid C-cell tumors
+  drug: liraglutide
+  expect: ["fda:liraglutide:boxed", "fda:liraglutide:warnings"]
+- query: epinephrine dilution for intravenous cardiac arrest
+  drug: epinephrine
+  expect: ["fda:epinephrine"]
+- query: lidocaine maximum dose local anesthesia
+  drug: lidocaine hydrochloride
+  expect: ["fda:lidocaine-hydrochloride:dosage"]
+- query: cefazolin perioperative prophylaxis dosing
+  drug: cefazolin
+  expect: ["fda:cefazolin:dosage", "fda:cefazolin:indications"]
