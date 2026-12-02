@@ -119,6 +119,21 @@ def _collect_sources(result: Any, ctx: ToolContext, sources: dict) -> None:
     walk(result)
 
 
+def fit_context(messages: list[dict], budget_chars: int = 15000, keep_last: int = 2) -> list[dict]:
+    """Keep requests inside free-tier token-per-minute limits: older tool results are shortened,
+    the most recent ones are kept whole."""
+    total = sum(len(str(m.get("content") or "")) for m in messages)
+    if total <= budget_chars:
+        return messages
+    tool_idx = [i for i, m in enumerate(messages) if m.get("role") == "tool"]
+    out = [dict(m) for m in messages]
+    for i in tool_idx[:-keep_last]:
+        c = str(out[i].get("content") or "")
+        if len(c) > 500:
+            out[i]["content"] = c[:500] + ' ..."(older result shortened; call the tool again if needed)"'
+    return out
+
+
 class AgentRun:
     def __init__(self, name: str, ctx: ToolContext, emit: Callable[[dict], None]):
         self.name = name
@@ -142,7 +157,7 @@ class AgentRun:
         ]
         nudged = False
         for step in range(max_steps):
-            res = _with_retry(llm.chat, messages, tools=schemas, tool_choice="auto", temperature=temperature, max_tokens=1500)
+            res = _with_retry(llm.chat, fit_context(messages), tools=schemas, tool_choice="auto", temperature=temperature, max_tokens=1200)
             self.llm_calls += 1
             self.providers.add(f"{res.provider}:{res.model}")
             if res.content and res.content.strip() and res.tool_calls:
@@ -179,7 +194,7 @@ class AgentRun:
         # Out of steps: ask for the structured result directly.
         self.log(event("note", self.name, "Step budget reached; requesting final structured result."))
         messages.append({"role": "user", "content": "Stop calling tools. Produce your final result now from what you have gathered."})
-        out, res = _with_retry(llm.chat_json, messages, output, max_tokens=1800)
+        out, res = _with_retry(llm.chat_json, fit_context(messages), output, max_tokens=1800)
         self.llm_calls += 1
         self.providers.add(f"{res.provider}:{res.model}")
         self.log(event("submit", self.name, "", output=out.model_dump()))

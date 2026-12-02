@@ -64,9 +64,9 @@ def _label_to_sections(lbl: dict, wanted: list[str]) -> list[dict]:
         if not text:
             continue
         pieces = split_text(text)
-        for i, piece in enumerate(pieces[:4], start=1):
+        for i, piece in enumerate(pieces[:3], start=1):
             cid = f"{base}:{code}" + (f":{i}" if len(pieces) > 1 else "")
-            out.append({"id": cid, "section": code, "text": piece})
+            out.append({"id": cid, "section": code, "text": piece[:800]})
     return out
 
 

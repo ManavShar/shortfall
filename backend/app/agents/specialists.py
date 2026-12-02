@@ -235,6 +235,11 @@ def run_safety(state: dict, ctx: ToolContext, emit) -> tuple[dict, AgentRun]:
         c = dict(c)
         if c.get("status") == "proposed":
             v = by.get(c["drug"].lower()) or next((x for k, x in by.items() if k in c["drug"].lower() or c["drug"].lower() in k), None)
+            if v is None:  # names differ in wording: match on shared drug-name words
+                import re as _re
+
+                words = {w for w in _re.findall(r"[a-z]{5,}", c["drug"].lower())} - {"suspension", "tablets", "capsules", "injection", "chewable", "potassium", "sodium", "hydrochloride"}
+                v = next((x for k, x in by.items() if words & set(_re.findall(r"[a-z]{5,}", k))), None)
             if v is None:
                 c["status"], c["safety"] = "proposed", {"verdict": "unchecked", "reasons": "Safety agent did not return a verdict."}
             elif v.verdict == "veto":

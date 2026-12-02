@@ -14,6 +14,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 sys.path.insert(0, str(ROOT / "backend"))
 sys.path.insert(0, str(ROOT / "eval"))
 
@@ -57,7 +59,10 @@ def main() -> None:
 
     def emit(cid, ev):
         orig(cid, ev)
-        printer(ev)
+        try:
+            printer(ev)
+        except Exception as exc:  # printing must never break a case
+            print("  (could not print event:", exc, ")")
 
     mgr._emit = emit
     res = run_scenario(mgr, scen)

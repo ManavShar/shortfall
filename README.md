@@ -41,7 +41,7 @@ Search combines BM25 and `BAAI/bge-small-en-v1.5` embeddings by weighted recipro
 
 ### Model
 
-Development and the demo use `Qwen/Qwen2.5-7B-Instruct-AWQ`, served by vLLM on a Colab T4 GPU and exposed through a tunnel (`colab/shortfall_llm_server.ipynb`). When that endpoint is offline the client fails over to Hugging Face Inference Providers.
+The agents call open-weight models through Groq's OpenAI-compatible API: `openai/gpt-oss-120b`, `qwen/qwen3.8-27b` and `openai/gpt-oss-20b`. The free tier limits tokens per minute for each model, so the client rotates across the three and waits out rate limits. Any other OpenAI-compatible endpoint (a self-hosted vLLM or Ollama server, Hugging Face Inference Providers) works by changing three environment variables.
 
 ## Running locally
 
@@ -57,9 +57,7 @@ cp .env.example .env                               # fill in the model endpoint
 
 Open http://localhost:7860. The ONNX encoders download from the Hugging Face Hub on first use.
 
-For a model endpoint, either:
-- run `colab/shortfall_llm_server.ipynb` on a Colab GPU and copy the printed URL and key into `.env` or into **Model settings** in the app, or
-- set `HF_TOKEN` (a token allowed to call Inference Providers).
+For the model, create a free API key at console.groq.com and put it in `.env` as `LLM_API_KEY` (the other two values in `.env.example` already point to Groq). Any OpenAI-compatible endpoint can be used instead.
 
 Docker:
 
@@ -94,8 +92,8 @@ Results are written to `eval/results/`.
 - U.S. Food and Drug Administration, openFDA drug label and drug shortage endpoints (public domain). openFDA data is not validated for clinical use.
 - U.S. National Library of Medicine, RxNav RxNorm and RxClass APIs.
 - World Health Organization, *WHO Model List of Essential Medicines, 24th list* (2025) and *The WHO AWaRe (Access, Watch, Reserve) Antibiotic Book* (2022), CC BY-NC-SA 3.0 IGO.
-- Qwen2.5-7B-Instruct (Alibaba Cloud, Apache 2.0); BAAI bge-small-en-v1.5 (MIT); ms-marco-MiniLM-L-6-v2 cross-encoder (Apache 2.0).
-- LangGraph, FastAPI, vLLM, ONNX Runtime, React, React Flow.
+- gpt-oss-120b and gpt-oss-20b (OpenAI, Apache 2.0) and Qwen3.8-27B (Alibaba Cloud), served by Groq; BAAI bge-small-en-v1.5 (MIT); ms-marco-MiniLM-L-6-v2 cross-encoder (Apache 2.0).
+- LangGraph, FastAPI, ONNX Runtime, rank-bm25, React, React Flow.
 
 ## Limitations
 

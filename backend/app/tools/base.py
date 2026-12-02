@@ -82,7 +82,7 @@ def run_tool(name: str, args: dict, ctx: ToolContext) -> dict:
     return env
 
 
-def compact(obj: Any, limit: int = 6000) -> str:
+def compact(obj: Any, limit: int = 3500) -> str:
     """Serialise a tool result for the model, trimming very long payloads."""
     s = json.dumps(obj, ensure_ascii=False, default=str)
     if len(s) > limit:

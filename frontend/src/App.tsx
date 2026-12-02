@@ -513,7 +513,7 @@ function Settings({ onClose }: { onClose: () => void }) {
           <div className="grow">
             <div style={{ fontWeight: 600 }}>Model endpoint</div>
             <div className="small muted">
-              Point Shortfall at an OpenAI-compatible server, such as the Colab vLLM notebook. Without one, the hosted fallback model is used.
+              Point Shortfall at any OpenAI-compatible endpoint (Groq, a self-hosted vLLM or Ollama server). Several models can be given, comma-separated.
             </div>
           </div>
           <button className="btn sm" onClick={onClose}>
@@ -521,7 +521,7 @@ function Settings({ onClose }: { onClose: () => void }) {
           </button>
         </div>
         <div className="drawer-b stack" style={{ whiteSpace: "normal" }}>
-          <input className="input" placeholder="Base URL, e.g. https://xxxx.trycloudflare.com/v1" value={url} onChange={(e) => setUrl(e.target.value)} />
+          <input className="input" placeholder="Base URL, e.g. https://api.groq.com/openai/v1" value={url} onChange={(e) => setUrl(e.target.value)} />
           <input className="input" placeholder="API key" type="password" value={key} onChange={(e) => setKey(e.target.value)} />
           <input className="input" placeholder="Model (optional)" value={model} onChange={(e) => setModel(e.target.value)} />
           <input className="input" placeholder="Admin token (required on the public deployment)" type="password" value={token} onChange={(e) => setToken(e.target.value)} />

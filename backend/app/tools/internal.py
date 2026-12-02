@@ -37,7 +37,7 @@ def knowledge_search(ctx: ToolContext, query: str, drug: str | None = None, sour
     hits = get_index().search(query, k=min(int(k or 5), 10), drug=drug, sources=sources)
     if not hits and drug:
         hits = get_index().search(f"{drug} {query}", k=min(int(k or 5), 10), sources=sources)
-    return {"query": query, "passages": [{"id": h.id, "title": h.title, "text": h.text, "url": h.url, "score": round(h.score, 3)} for h in hits]}
+    return {"query": query, "passages": [{"id": h.id, "title": h.title, "text": h.text[:700], "url": h.url, "score": round(h.score, 3)} for h in hits]}
 
 
 # ---------------------------------------------------------------- calculators

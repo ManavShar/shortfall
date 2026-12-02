@@ -84,11 +84,11 @@
   <rect x="830" y="20" width="310" height="150" rx="12" class="grp"/>
   <text x="848" y="44" class="h">LANGUAGE MODEL</text>
   <rect x="848" y="56" width="274" height="50" rx="9" class="box"/>
-  <text x="862" y="77" class="t">Qwen2.5-7B-Instruct (AWQ)</text>
-  <text x="862" y="94" class="s">vLLM on Colab T4, tunnel, tool calling</text>
+  <text x="862" y="77" class="t">gpt-oss-120b · Qwen3.8-27B · gpt-oss-20b</text>
+  <text x="862" y="94" class="s">Groq API, rotated on rate limits, tool calling</text>
   <rect x="848" y="112" width="274" height="46" rx="9" class="box"/>
   <text x="862" y="132" class="t">Fallback</text>
-  <text x="862" y="148" class="s">Hugging Face Inference Providers</text>
+  <text x="862" y="148" class="s">any OpenAI-compatible endpoint (HF, vLLM)</text>
   <path d="M800 100 H830" class="ln" marker-end="url(#a)"/>
 
   <!-- tools -->

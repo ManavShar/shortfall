@@ -87,7 +87,7 @@ def test_text_tool_call_recovery():
 
 def test_no_provider_raises():
     c = LLMClient()
-    c.primary = Provider("colab-vllm", None, None, "m", 5)
+    c.primary = Provider("primary", None, None, "m", 5)
     c.fallback = Provider("hf-router", "https://example.invalid/v1", None, "m", 5)
     try:
         c.chat([{"role": "user", "content": "hi"}])
@@ -198,7 +198,7 @@ def test_live_failover_from_dead_primary():
     _skip_if_offline()
     live = [p for p in llm.get_client().providers if p.configured][0]
     c = LLMClient()
-    c.primary = Provider("colab-vllm", "https://shortfall-dead-tunnel.invalid/v1", "x", live.model, 5)
+    c.primary = Provider("primary", "https://shortfall-dead-tunnel.invalid/v1", "x", live.model, 5)
     c.fallback = Provider("live", live.base_url, live.api_key, live.model, 60)
     t0 = time.monotonic()
     r = c.chat([{"role": "user", "content": "Reply with the single word: ok"}], max_tokens=5)
