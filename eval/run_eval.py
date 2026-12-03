@@ -1,6 +1,6 @@
 """Run every scenario end to end, score it, and run the plain-chatbot baseline on the same requests.
 
-Usage:  python eval/run_eval.py [--only S1_cisplatin_clean,S3_allergy_change] [--no-baseline]
+Usage:  python eval/run_eval.py [--only S1_cisplatin_clean,S3_allergy_change] [--no-baseline | --baseline-only]
 Writes eval/results/{runs.json, summary.json, summary.md, traces/<scenario>.json}.
 """
 from __future__ import annotations
@@ -117,6 +117,8 @@ def score(scen: dict, res: dict) -> dict:
 
     met = v.get("metrics") or {}
     m["llm_calls"] = sum(a.get("llm_calls", 0) for a in met.values())
+    m["tokens"] = sum(a.get("tokens", 0) for a in met.values())
+    m["cached_tokens"] = sum(a.get("cached_tokens", 0) for a in met.values())
     m["providers"] = sorted({p for a in met.values() for p in a.get("providers", [])})
     return m
 
@@ -209,6 +211,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
     ap.add_argument("--no-baseline", action="store_true")
+    ap.add_argument("--baseline-only", action="store_true", help="run only the chatbot baseline for the chosen scenarios")
     ap.add_argument("--parallel", type=int, default=3)
     args = ap.parse_args()
     scenarios = yaml.safe_load((ROOT / "eval" / "scenarios.yaml").read_text(encoding="utf-8"))
@@ -225,6 +228,12 @@ def main() -> None:
     prev_base = json.loads((OUT / "baseline.json").read_text(encoding="utf-8")) if (OUT / "baseline.json").exists() and args.only else []
     def one(scen):
         print(f"== {scen['id']}: {scen['title']}", flush=True)
+        if args.baseline_only:
+            try:
+                return None, baseline(scen)
+            except Exception as exc:
+                print("   baseline failed:", exc, flush=True)
+                return None, None
         try:
             res = run_scenario(mgr, scen, verbose=False)
         except Exception as exc:

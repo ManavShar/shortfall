@@ -68,7 +68,8 @@ def make_ctx(state: dict) -> ToolContext:
 
 
 def _metrics(run: AgentRun) -> dict:
-    return {"llm_calls": run.llm_calls, "tool_calls": run.tool_calls, "providers": sorted(run.providers)}
+    return {"llm_calls": run.llm_calls, "tool_calls": run.tool_calls, "tokens": run.tokens,
+            "cached_tokens": run.cached_tokens, "providers": sorted(run.providers)}
 
 
 def _merge_metrics(state: dict, agent: str, run: AgentRun) -> dict:
@@ -76,6 +77,8 @@ def _merge_metrics(state: dict, agent: str, run: AgentRun) -> dict:
     a = dict(m.get(agent) or {"llm_calls": 0, "tool_calls": 0, "runs": 0, "providers": []})
     a["llm_calls"] += run.llm_calls
     a["tool_calls"] += run.tool_calls
+    a["tokens"] = a.get("tokens", 0) + run.tokens
+    a["cached_tokens"] = a.get("cached_tokens", 0) + run.cached_tokens
     a["runs"] += 1
     a["providers"] = sorted(set(a["providers"]) | run.providers)
     m[agent] = a
@@ -376,7 +379,18 @@ def verifier(state: CaseState) -> dict:
     facts.append(json.dumps(state.get("shortage") or {}, default=str))
     facts.append(json.dumps(spec))
     ctx.case_state["_tool_text"] = " ".join(facts)
-    report, run = sp.verify_texts(texts, ctx, emit, context_text=" ".join(facts))
+    alloc = state.get("allocation") or {}
+    case_facts = json.dumps({
+        "shortage_tier": alloc.get("tier") or (state.get("shortage") or {}).get("tier"),
+        "network_days_on_hand": alloc.get("network_days_on_hand") or (state.get("shortage") or {}).get("network_days_on_hand"),
+        "horizon_days": alloc.get("horizon_days"),
+        "coverage_by_priority": alloc.get("coverage_by_priority"),
+        "unmet_by_priority": alloc.get("unmet_by_priority"),
+        "transfers": alloc.get("transfers"),
+        "allocations": [{k: a.get(k) for k in ("ward_id", "allocated", "daily_demand", "days_covered", "unmet")} for a in alloc.get("allocations", [])],
+        "approved_alternatives": [c.get("drug") for c in state.get("candidates", []) if c.get("status") in ("approved", "recommended")],
+    }, default=str)
+    report, run = sp.verify_texts(texts, ctx, emit, context_text=" ".join(facts), case_facts=case_facts)
     # Attach per-candidate grounding results so the pharmacist sees them at the gate.
     cands = []
     for c in state.get("candidates", []):

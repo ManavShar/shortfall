@@ -177,3 +177,10 @@ def test_lookup_tolerates_subclause_and_missing_chunk_number():
     assert f("KHN-PHA-022:s5.2")["id"] == "KHN-PHA-022:s5"
     assert f("fda:carboplatin:dosage:99") is not None
     assert f("made:up:id") is None
+
+
+def test_planner_never_drops_safety_or_source_check():
+    plan = P.plan_from_selection(["intake", "evidence", "supply"])
+    ids = [t["id"] for t in plan]
+    assert {"safety", "verify_evidence", "shortlist"} <= set(ids)
+    assert ids.index("evidence") < ids.index("safety") < ids.index("verify_evidence") < ids.index("shortlist")

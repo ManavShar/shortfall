@@ -143,7 +143,15 @@ class AgentRun:
         self.sources: dict[str, dict] = {}
         self.tool_calls = 0
         self.llm_calls = 0
+        self.tokens = 0
+        self.cached_tokens = 0
         self.providers: set[str] = set()
+
+    def _count(self, res) -> None:
+        self.llm_calls += 1
+        self.providers.add(f"{res.provider}:{res.model}")
+        self.tokens += int(res.usage.get("total_tokens", 0) or 0)
+        self.cached_tokens += int(res.usage.get("cached_tokens", 0) or 0)
 
     def log(self, ev: dict) -> None:
         self.events.append(ev)
@@ -158,8 +166,7 @@ class AgentRun:
         nudged = False
         for step in range(max_steps):
             res = _with_retry(llm.chat, fit_context(messages), tools=schemas, tool_choice="auto", temperature=temperature, max_tokens=1200)
-            self.llm_calls += 1
-            self.providers.add(f"{res.provider}:{res.model}")
+            self._count(res)
             if res.content and res.content.strip() and res.tool_calls:
                 self.log(event("thought", self.name, res.content.strip()[:600]))
             if not res.tool_calls:
@@ -195,8 +202,7 @@ class AgentRun:
         self.log(event("note", self.name, "Step budget reached; requesting final structured result."))
         messages.append({"role": "user", "content": "Stop calling tools. Produce your final result now from what you have gathered."})
         out, res = _with_retry(llm.chat_json, fit_context(messages), output, max_tokens=1800)
-        self.llm_calls += 1
-        self.providers.add(f"{res.provider}:{res.model}")
+        self._count(res)
         self.log(event("submit", self.name, "", output=out.model_dump()))
         return out
 
@@ -204,7 +210,6 @@ class AgentRun:
         messages = [{"role": "system", "content": COMMON_RULES + "\n\n" + system}, {"role": "user", "content": user}]
         t0 = time.time()
         out, res = _with_retry(llm.chat_json, messages, output, temperature=temperature, max_tokens=1800)
-        self.llm_calls += 1
-        self.providers.add(f"{res.provider}:{res.model}")
+        self._count(res)
         self.log(event("llm", self.name, "", latency_s=round(time.time() - t0, 2)))
         return out

@@ -383,10 +383,11 @@ class JudgeOut(BaseModel):
 
 JUDGE_SYS = """Role: Verifier. For each numbered claim, decide whether the quoted source passages support it.
 'yes' = fully supported, 'partly' = some detail not in the passages, 'no' = not supported or contradicted.
-Judge only against the passages shown. Be strict about numbers and populations."""
+Judge only against the passages and the case data shown. Be strict about numbers and populations."""
 
 
-def verify_texts(texts: dict[str, tuple[str, list[str]]], ctx: ToolContext, emit, use_llm: bool = True, context_text: str = "") -> tuple[dict, AgentRun]:
+def verify_texts(texts: dict[str, tuple[str, list[str]]], ctx: ToolContext, emit, use_llm: bool = True, context_text: str = "",
+                 case_facts: str = "") -> tuple[dict, AgentRun]:
     """Deterministic grounding check on every text, then an LLM support check on cited claims.
 
     texts maps a key to (text, field-level citation ids used when a sentence has no inline citation)."""
@@ -412,6 +413,9 @@ def verify_texts(texts: dict[str, tuple[str, list[str]]], ctx: ToolContext, emit
         for i, (_, c) in enumerate(claims_for_llm):
             passages = "\n".join(f"  [{cid}] {(look(cid) or {}).get('text', '')[:700]}" for cid in c.citations[:3])
             blocks.append(f"Claim {i}: {grounding.CITE.sub('', c.sentence).strip()}\nPassages:\n{passages}")
+        if case_facts:
+            blocks.insert(0, "Case data from the system's own tools (inventory, shortage tier, allocation optimiser); claims about "
+                             f"these figures may be supported by it:\n{case_facts[:1800]}")
         try:
             out = run.ask_json(JUDGE_SYS, "\n\n".join(blocks), JudgeOut)
             for j in out.judgements:

@@ -189,7 +189,11 @@ class InitialPlan(BaseModel):
 def plan_from_selection(selection: list[str]) -> list[Task]:
     """Build a valid DAG from the supervisor's selection, keeping mandatory steps."""
     mandatory = {"intake", "confirm_spec", "shortage_intel", "supply", "allocation", "comms", "verify_outputs", "messages", "dispatch"}
-    chosen = [t for t, _ in DEFAULT_ORDER if t in set(selection) | mandatory]
+    picked = set(selection) | mandatory
+    if picked & {"evidence", "safety", "verify_evidence", "shortlist"}:
+        # Safety rule: alternatives are never shown without an independent safety review and a source check.
+        picked |= {"evidence", "safety", "verify_evidence", "shortlist"}
+    chosen = [t for t, _ in DEFAULT_ORDER if t in picked]
     plan, prev = [], None
     for tid in chosen:
         plan.append(make_task(tid, [prev] if prev else []))

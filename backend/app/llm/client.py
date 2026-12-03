@@ -285,6 +285,8 @@ class LLMClient:
         )
         self._last_used: str | None = None
         self._model_cursor: dict[str, int] = {}
+        # "provider/model" -> monotonic time until which a model's daily quota is used up
+        self._exhausted: dict[str, float] = {}
 
     # ------------------------------------------------------------------ config
 
@@ -463,18 +465,52 @@ class LLMClient:
         models = [m.strip() for m in provider.model.split(",") if m.strip()] or [provider.model]
         start = self._model_cursor.get(provider.name, 0) % len(models)
         order = models[start:] + models[:start]
-        for round_ in range(8):
+        # Free tiers count daily tokens over a rolling window, so quota comes back in
+        # small steps. Wait for it up to LLM_MAX_WAIT_S, then give up with a clear error.
+        deadline = time.monotonic() + float(os.getenv("LLM_MAX_WAIT_S", "1200"))
+        while True:
             waits = []
-            for m in order:
+            bad_tool_call: BadRequestError | None = None
+            now = time.monotonic()
+            live = [m for m in order if self._exhausted.get(f"{provider.name}/{m}", 0.0) <= now]
+            if not live:
+                soonest = min(self._exhausted[f"{provider.name}/{m}"] for m in order) - now
+                if now + soonest > deadline:
+                    raise LLMError(f"{provider.name}: daily quota used up on every model (next reset in about {soonest / 60:.0f} min)")
+                log.info("daily quota used up on every model; waiting %.0f s", soonest)
+                time.sleep(soonest + 1.0)
+                continue
+            for m in live:
                 try:
                     resp = client.chat.completions.create(**{**kwargs, "model": m})
-                    self._model_cursor[provider.name] = (models.index(m) + 1) % len(models)
+                    # Stay on the model that answered: consecutive agent steps share a
+                    # prompt prefix, and where a server caches prompts the cache is per model.
+                    self._model_cursor[provider.name] = models.index(m)
                     return resp
                 except RateLimitError as exc:
+                    self._model_cursor[provider.name] = (models.index(m) + 1) % len(models)
+                    wait = _retry_after(exc)
+                    if "per day" in str(exc).lower() or wait > 120:
+                        # Daily quota, not a per-minute limit: skip this model until it resets.
+                        self._exhausted[f"{provider.name}/{m}"] = time.monotonic() + wait
+                        attempts.append({"provider": provider.name, "model": m, "error": "daily quota used up"})
+                        continue
                     attempts.append({"provider": provider.name, "model": m, "error": "rate limited"})
-                    waits.append(_retry_after(exc))
+                    waits.append(wait)
+                except BadRequestError as exc:
+                    # Some servers reject a reply whose tool call was malformed
+                    # (bad JSON, missing arguments). Another model usually gets it right.
+                    if "tool call" not in str(exc).lower() and "tool_use_failed" not in str(exc):
+                        raise
+                    attempts.append({"provider": provider.name, "model": m, "error": "malformed tool call"})
+                    bad_tool_call = exc
+            if not waits:
+                if bad_tool_call is not None:
+                    raise bad_tool_call
+                continue  # every live model hit its daily quota; the check above reports it
+            if time.monotonic() + min(waits) > deadline:
+                raise LLMError(f"{provider.name}: every model stayed rate limited")
             time.sleep(min(max(min(waits), 2.0), 60.0))
-        raise LLMError(f"{provider.name}: every model stayed rate limited")
 
     def _call(
         self,
@@ -551,6 +587,8 @@ class LLMClient:
                 "completion_tokens": resp.usage.completion_tokens or 0,
                 "total_tokens": resp.usage.total_tokens or 0,
             }
+            details = getattr(resp.usage, "prompt_tokens_details", None)
+            usage["cached_tokens"] = (getattr(details, "cached_tokens", 0) or 0) if details is not None else 0
         provider.failed_until, provider.last_error = 0.0, None
         self._last_used = provider.name
         return ChatResult(
@@ -576,9 +614,9 @@ def _retry_after(exc: Exception) -> float:
         pass
     import re as _re
 
-    m = _re.search(r"try again in (?:(\d+)m)?([\d.]+)s", str(exc))
-    if m:
-        return float(m.group(1) or 0) * 60 + float(m.group(2))
+    m = _re.search(r"try again in (?:(\d+)h)?(?:(\d+)m)?(?:([\d.]+)s)?", str(exc))
+    if m and any(m.groups()):
+        return float(m.group(1) or 0) * 3600 + float(m.group(2) or 0) * 60 + float(m.group(3) or 0)
     return 10.0
 
 
