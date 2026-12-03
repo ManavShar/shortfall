@@ -115,7 +115,7 @@
   <text x="274" y="578" class="s">openFDA drug-shortage records</text>
   <text x="274" y="594" class="s">WHO Essential Medicines List 2025 · WHO AWaRe Antibiotic Book</text>
   <text x="274" y="610" class="s">Network policies KHN-PHA-014/022/031, KHN-NET-003 (synthetic)</text>
-  <text x="274" y="634" class="s">BM25 + bge-small embeddings, weighted RRF, MiniLM cross-encoder</text>
+  <text x="274" y="634" class="s">bge-small embeddings + BM25, weighted RRF</text>
   <text x="274" y="650" class="s">ONNX Runtime on CPU · stable citation ids</text>
   <rect x="696" y="518" width="210" height="146" rx="10" class="box"/>
   <text x="712" y="542" class="t">Inventory (SQLite)</text>

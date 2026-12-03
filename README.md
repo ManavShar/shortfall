@@ -37,7 +37,7 @@ Human gates: confirm the interpreted case, approve or reject each alternative (a
 - the WHO AWaRe Antibiotic Book
 - four synthetic network policy documents
 
-Search combines BM25 and `BAAI/bge-small-en-v1.5` embeddings by weighted reciprocal rank fusion, then `cross-encoder/ms-marco-MiniLM-L-6-v2` re-ranks the results. Both models run on ONNX Runtime on CPU. Every chunk has a stable citation id (for example `fda:carboplatin:dosage:1`, `KHN-PHA-031:s3`).
+Search combines `BAAI/bge-small-en-v1.5` embeddings with BM25 by weighted reciprocal rank fusion, on ONNX Runtime on the CPU. A cross-encoder re-ranker (`cross-encoder/ms-marco-MiniLM-L-6-v2`) is available with `USE_RERANKER=1` but is off by default, because on the retrieval check it lowered MRR@5 from 0.967 to 0.900 and added about a second per search. Every chunk has a stable citation id (for example `fda:carboplatin:dosage:1`, `KHN-PHA-031:s3`).
 
 ### Model
 
