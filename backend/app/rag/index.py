@@ -3,6 +3,7 @@ then re-ranked by a cross-encoder. Everything runs on CPU."""
 from __future__ import annotations
 
 import json
+import os
 import re
 import threading
 from dataclasses import dataclass
@@ -54,7 +55,7 @@ class Hit:
 
 
 class KnowledgeIndex:
-    def __init__(self, index_dir: Path = INDEX_DIR, use_reranker: bool = True):
+    def __init__(self, index_dir: Path = INDEX_DIR, use_reranker: bool | None = None):
         self.dir = index_dir
         self.chunks: list[dict] = [json.loads(l) for l in (index_dir / "chunks.jsonl").read_text(encoding="utf-8").splitlines()]
         self.by_id = {c["id"]: c for c in self.chunks}
@@ -62,7 +63,9 @@ class KnowledgeIndex:
         self.bm25 = BM25Okapi([tokenize(c["title"] + " " + c["text"]) for c in self.chunks])
         self._embedder = None
         self._reranker = None
-        self.use_reranker = use_reranker
+        # The MS MARCO cross-encoder did not improve ranking on clinical text (eval/retrieval_check.py)
+        # and adds about a second per search, so it is off unless USE_RERANKER=1.
+        self.use_reranker = use_reranker if use_reranker is not None else os.getenv("USE_RERANKER", "0") == "1"
         self.rerank_pool = 16
         self._lock = threading.Lock()
 
@@ -113,10 +116,10 @@ class KnowledgeIndex:
             qv = self.embedder.encode([QUERY_PREFIX + query])[0]
             dense = self.emb[idx] @ qv
 
-            # Weighted reciprocal rank fusion: dense carries more weight, BM25 rescues exact terms
-            # (drug names, section words, policy numbers).
+            # Weighted reciprocal rank fusion: dense carries most of the weight; BM25 breaks ties on
+            # exact terms (drug names, section words, policy numbers). Weight chosen with retrieval_check.py.
             rrf: dict[int, float] = {}
-            for weight, ranking in ((0.6, np.argsort(-bm)[:pool]), (1.0, np.argsort(-dense)[:pool])):
+            for weight, ranking in ((0.15, np.argsort(-bm)[:pool]), (1.0, np.argsort(-dense)[:pool])):
                 for rank, j in enumerate(ranking):
                     rrf[int(idx[j])] = rrf.get(int(idx[j]), 0.0) + weight / (60 + rank)
             cand = sorted(rrf, key=rrf.get, reverse=True)[: self.rerank_pool]

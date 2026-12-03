@@ -1,7 +1,8 @@
 {
  "bm25": {
   "recall@5": 0.9,
-  "ms_per_query": 15,
+  "mrr@5": 0.779,
+  "ms_per_query": 70,
   "misses": [
    {
     "query": "amoxicillin pediatric dosing oral suspension mg/kg",
@@ -23,17 +24,20 @@
  },
  "dense": {
   "recall@5": 1.0,
-  "ms_per_query": 90,
+  "mrr@5": 0.967,
+  "ms_per_query": 378,
   "misses": []
  },
  "hybrid": {
   "recall@5": 1.0,
-  "ms_per_query": 30,
+  "mrr@5": 0.967,
+  "ms_per_query": 295,
   "misses": []
  },
  "hybrid+rerank": {
   "recall@5": 1.0,
-  "ms_per_query": 1050,
+  "mrr@5": 0.9,
+  "ms_per_query": 946,
   "misses": []
  }
 }

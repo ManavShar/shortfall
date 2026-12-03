@@ -41,15 +41,17 @@ def main() -> None:
     idx = get_index()
     results = {}
     for mode in ["bm25", "dense", "hybrid", "hybrid+rerank"]:
-        t0, hits, misses = time.time(), 0, []
+        t0, hits, misses, rr = time.time(), 0, [], 0.0
         for q in queries:
             got = ranked_ids(idx, q, mode)
-            ok = any(re.sub(r"^(fda:[a-z-]+?)\d+:", lambda m: m.group(1) + ":", g).startswith(e) for g in got for e in q["expect"])
+            flags = [any(re.sub(r"^(fda:[a-z-]+?)\d+:", lambda m: m.group(1) + ":", g).startswith(e) for e in q["expect"]) for g in got]
+            ok = any(flags)
+            rr += 1.0 / (flags.index(True) + 1) if ok else 0.0
             hits += ok
             if not ok:
                 misses.append({"query": q["query"], "top": got[:3]})
-        results[mode] = {"recall@5": round(hits / len(queries), 3), "ms_per_query": int((time.time() - t0) * 1000 / len(queries)), "misses": misses}
-        print(f"{mode:15s} recall@{K} = {results[mode]['recall@5']:.2f}  ({results[mode]['ms_per_query']} ms/query)")
+        results[mode] = {"recall@5": round(hits / len(queries), 3), "mrr@5": round(rr / len(queries), 3), "ms_per_query": int((time.time() - t0) * 1000 / len(queries)), "misses": misses}
+        print(f"{mode:15s} recall@{K} = {results[mode]['recall@5']:.2f}  MRR@{K} = {results[mode]['mrr@5']:.3f}  ({results[mode]['ms_per_query']} ms/query)")
     out = ROOT / "eval" / "results"
     out.mkdir(parents=True, exist_ok=True)
     (out / "retrieval.json").write_text(json.dumps(results, indent=1), encoding="utf-8")
