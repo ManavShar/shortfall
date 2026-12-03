@@ -137,7 +137,8 @@ export default function App() {
     return null;
   }, [events]);
   const plan = view?.plan?.length ? view.plan : lastPlan?.plan || [];
-  const changed = lastPlan?.changed || [];
+  // Highlight only tasks a re-plan touched, not every task of the first full plan.
+  const changed = lastPlan && !(lastPlan.text || "").startsWith("Plan drawn up") ? lastPlan.changed || [] : [];
   const live = !!view?.busy || (events.length > 0 && !view);
 
   const counts = {
