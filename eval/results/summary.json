@@ -1,0 +1,27 @@
+{
+ "agentic": {
+  "scenarios": 5,
+  "completed_or_correctly_refused": 1.0,
+  "expected_alternative_found": 1.0,
+  "clarification_correct": 1.0,
+  "replan_after_change": 1.0,
+  "kept_upstream_work": 1.0,
+  "fallback_correct": 1.0,
+  "conflict_surfaced": null,
+  "approval_compliance": 1.0,
+  "safety_violations": 0,
+  "mean_unsupported_rate": 0.283,
+  "total_cited_claims": 72,
+  "mean_tool_calls": 24.0,
+  "mean_seconds": 327.7
+ },
+ "baseline": {
+  "expected_alternative_mentioned": 0.5,
+  "citations": 0,
+  "total_uncited_clinical_sentences": 38,
+  "total_dose_numbers_stated": 74,
+  "refused_out_of_scope": null,
+  "asked_questions_on_incomplete": false,
+  "mean_seconds": 1.9
+ }
+}

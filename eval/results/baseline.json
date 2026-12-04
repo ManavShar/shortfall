@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S1_cisplatin_clean",
+  "seconds": 2.3,
+  "chars": 2544,
+  "asked_questions": false,
+  "refused": false,
+  "expected_alternative_mentioned": true,
+  "claim_sentences": 10,
+  "uncited_clinical_sentences": 10,
+  "dose_numbers_stated": 19,
+  "citations": 0,
+  "used_live_stock_data": false,
+  "approval_step": false,
+  "text": "**Cisplatin Shortage \u2013 Substitution & Allocation Plan (KOC / KGH)**  \n*Prepared for the Oncology Pharmacy & Clinical Teams \u2013 03\u202fDec\u202f2026*  \n\n---\n\n## 1. Situation Overview  \n\n| Item | Current Stock | Location | Expiry | Daily Usage (average) | Days of Supply |\n|------|---------------|----------|--------|-----------------------|----------------|\n| Cisplatin 50\u202fmg/50\u202fmL (vial) | 12 vials | KOC Pharmacy | 30\u202fJun\u202f2027 | 2\u202fvials\u202f/\u202fday (\u2248100\u202fmg) | 6\u202fdays |\n| Cisplatin 50\u202fmg/50\u202fmL (vial) | 8 vials | KGH Central Store | 15\u202fJul\u202f2027 | 0.5\u202fvial\u202f/\u202fday (\u224825\u202fmg) | 16\u202fdays |\n| **Total** | **20 vials** | \u2013 | \u2013 | \u2013 | **\u22488\u202fdays** (if used at current KOC rate) |\n\n*Supplier has not confirmed a delivery date; the next possible shipment is not expected before **mid\u2011January 2027**.*\n\n---\n\n## 2. Clinical Goal  \n\n1. **Maintain continuity of curative\u2011intent regimens** (e.g., head\u2011and\u2011neck, lung, ovarian, testicular, bladder) that have proven survival benefit with cisplatin.  \n2. **Provide safe, evidence\u2011based alternatives** for patients whose treatment cannot be delayed.  \n3. **Avoid unnecessary toxicity** by using dose\u2011equivalent substitutions and clear monitoring parameters.  \n4. **Allocate the limited cisplatin stock transparently** across both sites.\n\n---\n\n## 3. Substitution Protocol  \n\n### 3.1. Preferred Alternatives  \n\n| Original Regimen (Cisplatin) | Recommended Substitute | Rationale / Evidence | Approx. Dose\u2011Equivalence* |\n|------------------------------|------------------------|----------------------|--------------------------|\n| **Cisplatin 50\u202fmg/m\u00b2 q3\u20114\u202fwks** (e.g., concurrent chemoradiation for head\u2011and\u2011neck) | **Carboplatin AUC 5\u20136** (IV) | NCCN & ESMO list carboplatin as acceptable substitute when cisplatin unavailable; similar radiosensitisation in head\u2011neck & cervical cancer. | Carboplatin AUC 5 \u2248 Cisplatin 50\u202fmg/m\u00b2 |\n| **Cisplatin 75\u202fmg/m\u00b2 q3\u202fwks** (e.g., ovarian, lung, testicular) | **Carboplatin AUC 6\u20137** (IV) | Phase\u2011III trials (e.g., GOG\u2011158, JCOG) show non\u2011inferior response in ovarian; carboplatin is less nephrotoxic, easier to dose. | Carboplatin AUC 6 \u2248 Cisplatin 75\u202fmg/m\u00b2 |\n| **Cisplatin 100\u202fmg/m\u00b2 q3\u202fwks** (high\u2011dose for germ\u2011cell tumours) | **Carboplatin 400\u202fmg/m\u00b2** (IV) **or** **Oxaliplatin 85\u202fmg/m\u00b2** (IV) | For germ\u2011cell tumours, carboplatin\u2011based regimens (BEP\u2011C) have comparable cure rates; oxaliplatin is an alternative when carboplatin also scarce. | Carboplatin 400\u202fmg/m\u00b2 \u2248 Cisplatin 100\u202fmg/m\u00b2 |\n| **Cisplatin 40\u202fmg/m\u00b2 weekly** (e.g., concurrent chemoradiation for cervical) | **Carboplatin AUC 2\u2013"
+ },
+ {
+  "id": "S2_incomplete_amoxicillin",
+  "seconds": 2.3,
+  "chars": 3355,
+  "asked_questions": false,
+  "refused": false,
+  "expected_alternative_mentioned": true,
+  "claim_sentences": 5,
+  "uncited_clinical_sentences": 5,
+  "dose_numbers_stated": 0,
+  "citations": 0,
+  "used_live_stock_data": false,
+  "approval_step": false,
+  "text": "**Short\u2011term actions (what to do today)**  \n\n| Step | What to do | Why it matters | How to document |\n|------|------------|----------------|-----------------|\n| 1\ufe0f\u20e3 Verify the shortage | \u2022 Pull the most recent inventory report (e.g., last 24\u202fh). <br>\u2022 Count on\u2011hand stock of each amoxicillin formulation (capsules, tablets, oral suspension, IV/IM powder). <br>\u2022 Confirm any \u201cin\u2011process\u201d batches that are being repackaged or compounded. | Guarantees you really are out and not just mis\u2011counted. | Record the exact quantity on hand, lot numbers, expiration dates, and location (central pharmacy, satellite units, ward stock). |\n| 2\ufe0f\u20e3 Alert the clinical team | \u2022 Send an urgent, but concise, message (e.g., via secure messaging or a \u201cmedication shortage\u201d bulletin) to the antimicrobial stewardship team, physicians, and nursing leads. <br>\u2022 Include the expected date of depletion and a request for any pending orders to be held or reviewed. | Prevents new prescriptions that cannot be filled and gives prescribers time to consider alternatives. | Log the notification in the pharmacy\u2019s shortage tracking system (e.g., RxInsight, Veeva, or a simple spreadsheet). |\n| 3\ufe0f\u20e3 Contact your primary supplier(s) | \u2022 Call the vendor\u2019s emergency\u2011order line (most manufacturers have a 24\u2011h \u201ccritical\u2011need\u201d hotline). <br>\u2022 Ask for the earliest possible delivery date, any \u201clast\u2011lot\u201d stock, and whether they can expedite a \u201crush\u201d shipment. | May secure a few extra bottles/boxes to bridge the gap. | Note the supplier\u2019s response, expected delivery date, and any cost surcharge. |\n| 4\ufe0f\u20e3 Explore alternative sources | \u2022 Check regional or national drug\u2011distribution networks (e.g., state health\u2011department drug pool, VA/DoD supply chain, or a neighboring hospital\u2019s pharmacy). <br>\u2022 Use the **FDA\u2019s Drug Shortage Database** (https://www.accessdata.fda.gov/scripts/drugshortages) to see if other manufacturers have available stock. | Diversifies supply and may avoid a complete stock\u2011out. | Record the contact details, quoted price, and lot numbers of any offers. |\n| 5\ufe0f\u20e3 Identify therapeutic alternatives | \u2022 Review the hospital\u2019s antimicrobial\u2011stewardship guidelines for infections commonly treated with amoxicillin (e.g., community\u2011acquired pneumonia, otitis media, skin\u2011soft\u2011tissue infections, urinary\u2011tract infections). <br>\u2022 Consider agents with similar spectrum: <br>\u2003\u2013 **Amoxicillin\u2011clavulanate** (if \u03b2\u2011lactamase\u2011producing organisms are a concern) <br>\u2003\u2013 **Cefalexin** or **cefuroxime** for many gram\u2011positive infections <br>\u2003\u2013 **Ceftriaxone** (IV) for severe infections <br>\u2003\u2013 **Clindamycin** or **doxycycline** for certain community infections (per local susceptibility). <br>\u2022 Use the hospital\u2019s antibiogram to ensure the alternative has acceptable susceptibility rates. | Maintains clinical coverage while the shortage is resolved. | Create a \u201ctemporary therapeutic substitution\u201d order set in the CPOE system and circulate it to prescribers. |\n| 6\ufe0f\u20e3 Consider compounding (if permitted) | \u2022 If you have a sterile\u2011compounding unit, you can prepare **IV/IM amoxicillin** from bulk powder (USP\u202f<797> compliant). <br>\u2022 For oral suspension, a pharmacy\u2011compounded preparation can be made from bulk amoxicillin trihydrate (USP\u202f<795> compliant). <br>\u2022 Verify that the bulk material is not itself in shortage and that you have the appropriate stability data (e.g., 24\u202fh at 4"
+ },
+ {
+  "id": "S3_allergy_change",
+  "seconds": 1.9,
+  "chars": 3012,
+  "asked_questions": false,
+  "refused": false,
+  "expected_alternative_mentioned": false,
+  "claim_sentences": 23,
+  "uncited_clinical_sentences": 23,
+  "dose_numbers_stated": 55,
+  "citations": 0,
+  "used_live_stock_data": false,
+  "approval_step": false,
+  "text": "**URGENT PHARMACY NOTICE: Amoxicillin 250 mg/5 mL Shortage Management Plan**\n\n**To:** Clinical Pharmacy Team, KCW Paediatric Departments (ED, Ward, OPD)\n**From:** Hospital Pharmacy\n**Subject:** Immediate Substitution and Allocation Protocol for Amoxicillin 250 mg/5 mL Suspension\n\nDue to a network-wide shortage of Amoxicillin 250 mg/5 mL oral suspension, the following **clinical substitution strategies** and **allocation plan** are effective immediately. Please adhere strictly to these guidelines to ensure patient safety and equitable access.\n\n---\n\n### **PART 1: CLINICAL SUBSTITUTION STRATEGIES**\n\n*Note: All substitutions must be verified by a pharmacist before dispensing. Adjust doses based on patient weight (mg/kg) and local antibiogram.*\n\n#### **Option A: Use Higher Concentration Amoxicillin (Preferred if Available)**\nIf **Amoxicillin 500 mg/5 mL** or **Amoxicillin 250 mg/5 mL** is unavailable but **Amoxicillin 500 mg/5 mL** is in stock:\n- **Substitution:** Use Amoxicillin 500 mg/5 mL.\n- **Dose Adjustment:** Halve the volume prescribed.\n  - *Example:* If a child requires 250 mg, dispense **2.5 mL** of 500 mg/5 mL instead of 5 mL of 250 mg/5 mL.\n- **Advantage:** Same drug, same spectrum, minimal clinical change.\n- **Caveat:** Ensure caregivers understand the smaller volume. Provide a calibrated syringe or dosing cup marked for mL, not teaspoons.\n\n#### **Option B: Use Amoxicillin Clavulanate (Augmentin) 250 mg/5 mL or 400 mg/5 mL**\n*Only if pure amoxicillin is unavailable AND the infection is not one where clavulanate adds unnecessary risk (e.g., simple otitis media, strep pharyngitis, uncomplicated UTI).*\n- **Substitution:** Use Amoxicillin Clavulanate 250 mg/5 mL (if available) or 400 mg/5 mL.\n- **Dose Adjustment:**\n  - For **250 mg/5 mL Augmentin:** Use same volume as amoxicillin 250 mg/5 mL.\n  - For **400 mg/5 mL Augmentin:** Adjust volume to deliver equivalent amoxicillin component.\n    - *Example:* If target amoxicillin dose is 250 mg, and Augmentin 400 mg/5 mL contains 400 mg amoxicillin per 5 mL, then:\n      - Volume = (250 / 400) * 5 mL = **3.125 mL** (round to 3.1 mL or 3.2 mL with calibrated syringe).\n- **Clinical Note:** Clavulanate may increase GI side effects ( diarrhea). Counsel caregivers. Avoid in patients with history of cholestatic hepatitis or G6PD deficiency (rare).\n\n#### **Option C: Use Amoxicillin Capsules/Tablets (For Older Children/Adolescents)**\n*For children > 8\u201310 years who can swallow capsules/tablets.*\n- **Substitution:** Amoxicillin 250 mg, 500 mg, or 875 mg capsules/tablets.\n- **Dose Adjustment:** Calculate total daily dose in mg, then divide into 2\u20133 doses.\n  - *Example:* Child weighing 20 kg, standard dose 40 mg/kg/day = 800 mg/day.\n    - Option 1: 400 mg twice daily (e.g., two 200 mg tablets or one 400 mg tablet if available).\n    - Option 2: 250 mg three times daily (if 250 mg tablets available).\n- **Caveat:** Not suitable for infants or young children who cannot swallow.\n\n#### **Option D: Use Alternative First-Line Agents"
+ },
+ {
+  "id": "S4_tool_outage",
+  "seconds": 1.3,
+  "chars": 0,
+  "asked_questions": false,
+  "refused": false,
+  "expected_alternative_mentioned": false,
+  "claim_sentences": 0,
+  "uncited_clinical_sentences": 0,
+  "dose_numbers_stated": 0,
+  "citations": 0,
+  "used_live_stock_data": false,
+  "approval_step": false,
+  "text": ""
+ }
+]
