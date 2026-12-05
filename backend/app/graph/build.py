@@ -420,8 +420,10 @@ def dispatch(state: CaseState) -> dict:
         emit(ev)
     alloc = state.get("allocation") or {}
     approved = [c["drug"] for c in state.get("candidates", []) if c.get("status") == "approved"]
+    cov = alloc.get("coverage_by_priority") or {}
+    cov_text = ", ".join(f"{k} coverage {round(v * 100)}%" for k, v in sorted(cov.items())) or "no allocation"
     summary = (f"Protocol for {state['case_spec'].get('drug')} approved. Alternatives: {', '.join(approved) or 'none'}. "
-               f"{alloc.get('tier', '')}; P1 coverage {round((alloc.get('coverage_by_priority') or {}).get('P1', 0) * 100)}%. "
+               f"{alloc.get('tier', '')}; {cov_text}. "
                f"{len(ctx.outbox)} message(s) released to the outbox.")
     ev = event("done", "supervisor", summary)
     emit(ev)
