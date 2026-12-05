@@ -81,11 +81,22 @@ python scripts/build_index.py      # chunk and embed
 ```bash
 python -m pytest tests                  # deterministic components
 python eval/retrieval_check.py          # retrieval recall@5 with ablations
-python eval/run_eval.py                 # nine end-to-end scenarios + chatbot baseline
+python eval/run_eval.py                 # end-to-end scenarios + chatbot baseline
 python scripts/cli.py --scenario S3_allergy_change   # one scenario with a readable trace
 ```
 
-Results are written to `eval/results/`.
+Results are written to `eval/results/` (`summary.md`, `runs.json`, `baseline.json` and one trace per scenario).
+Free-tier quota allows about three full cases a day, so run scenarios one at a time with
+`--only <id> --parallel 1`; results merge with earlier runs. `--rescore` re-scores saved traces without model calls.
+
+Results so far (one run each, 3-5 Dec 2026, Groq free tier): eight of nine scenarios completed or were correctly
+refused; S7 (two concurrent shortages) has not been run yet. Every case with an expected alternative approved one,
+both mid-run changes re-planned only the affected tasks, the openFDA/RxNav outage fell back to cached data, the
+planted policy/label conflict was reported, and no message left without approval (7 early sends refused). The
+verifier flagged 35 of 136 cited claims (25.7%). A full case used 106,556-198,800 tokens and 281-494 s. The chatbot
+baseline named the same alternatives but cited nothing (264 unsourced clinical sentences) and, in one of two runs,
+gave a parent a dose for a child. Known weaknesses: after the allergy change in S3 the shortlist dropped the option
+for non-allergic children, and cefalexin (international name) is not matched to the US label name cephalexin.
 
 ## Data sources and acknowledgements
 
