@@ -103,7 +103,7 @@ planted policy/label conflict was reported, and no message left without approval
 verifier flagged 41 of 158 cited claims (25.9%). A full case used 106,556-198,800 tokens and 281-494 s. The chatbot
 baseline named the same alternatives but cited nothing (279 unsourced clinical sentences) and, in one of two runs,
 gave a parent a dose for a child. Known weaknesses: after the allergy change in S3 the shortlist dropped the option
-for non-allergic children, S7 recorded sodium bicarbonate as a second shortage but never addressed it, and cefalexin (international name) is not matched to the US label name cephalexin.
+for non-allergic children, S7 recorded sodium bicarbonate as a second shortage but never addressed it, in S9 the ICU demand change reached the supply agent's summary but not the optimiser's figures, and cefalexin (international name) is not matched to the US label name cephalexin.
 
 ## Data sources and acknowledgements
 
