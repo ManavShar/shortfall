@@ -4,7 +4,7 @@ A multi-agent assistant that helps hospital pharmacists respond to medicine shor
 
 Built for THA-3 (Introduction to LLMs): design and development of an agentic AI application.
 
-- **Live demo:** _added after deployment_
+- **Live demo:** https://shortfall-xuuf.onrender.com (free Render instance: the first load after a pause takes about a minute, and one case runs at a time)
 - **Setting:** Khor Health Network, a fictional three-site hospital network in Dubai (KGH Al Jaddaf, KCW Al Barsha South, KOC Dubai Silicon Oasis). Drug data is real; inventory and policies are synthetic.
 
 ![architecture](docs/architecture.svg)
@@ -97,14 +97,13 @@ Results are written to `eval/results/` (`summary.md`, `runs.json`, `baseline.jso
 Free-tier quota allows about three full cases a day, so run scenarios one at a time with
 `--only <id> --parallel 1`; results merge with earlier runs. `--rescore` re-scores saved traces without model calls.
 
-Results so far (one run each, 3-5 Dec 2026, Groq free tier): eight of nine scenarios completed or were correctly
-refused; S7 (two concurrent shortages) has not been run yet. Every case with an expected alternative approved one,
+Results (one run each, 3-10 Dec 2026, Groq free tier): all nine scenarios completed or were correctly refused. Every case with an expected alternative approved one,
 both mid-run changes re-planned only the affected tasks, the openFDA/RxNav outage fell back to cached data, the
-planted policy/label conflict was reported, and no message left without approval (7 early sends refused). The
-verifier flagged 35 of 136 cited claims (25.7%). A full case used 106,556-198,800 tokens and 281-494 s. The chatbot
-baseline named the same alternatives but cited nothing (264 unsourced clinical sentences) and, in one of two runs,
+planted policy/label conflict was reported, and no message left without approval (8 early sends refused). The
+verifier flagged 41 of 158 cited claims (25.9%). A full case used 106,556-198,800 tokens and 281-494 s. The chatbot
+baseline named the same alternatives but cited nothing (279 unsourced clinical sentences) and, in one of two runs,
 gave a parent a dose for a child. Known weaknesses: after the allergy change in S3 the shortlist dropped the option
-for non-allergic children, and cefalexin (international name) is not matched to the US label name cephalexin.
+for non-allergic children, S7 recorded sodium bicarbonate as a second shortage but never addressed it, and cefalexin (international name) is not matched to the US label name cephalexin.
 
 ## Data sources and acknowledgements
 
