@@ -105,6 +105,22 @@ baseline named the same alternatives but cited nothing (279 unsourced clinical s
 gave a parent a dose for a child. Known weaknesses: after the allergy change in S3 the shortlist dropped the option
 for non-allergic children, S7 recorded sodium bicarbonate as a second shortage but never addressed it, in S9 the ICU demand change reached the supply agent's summary but not the optimiser's figures, and cefalexin (international name) is not matched to the US label name cephalexin.
 
+### Reproducing the demonstration
+
+The demonstration can be repeated in the interface, on the live link or a local copy. Open the start page and
+pick a scenario card (or type a request), then answer the gates as they appear. Three scenarios need one extra
+step from the pharmacist:
+
+- S3 (amoxicillin): when the shortlist gate appears, type into the change box "Correction: a group of the
+  affected children on the paediatric ward have a documented immediate-type (anaphylactic) penicillin allergy.
+  The protocol must cover them."
+- S9 (dexmedetomidine): at the allocation gate, type "KGH Adult ICU census just rose by 6 ventilated patients;
+  expect Adult ICU dexmedetomidine use to rise to about 22 vials a day."
+- S4 (heparin): tick the "openFDA down" and "RxNav down" simulation boxes before starting the case.
+
+A step-by-step walkthrough with screenshots of every gate is submitted with the report. The scripted runs above
+give the same pharmacist answers without the interface.
+
 ## Data sources and acknowledgements
 
 - U.S. Food and Drug Administration, openFDA drug label and drug shortage endpoints (public domain). openFDA data is not validated for clinical use.
@@ -115,4 +131,4 @@ for non-allergic children, S7 recorded sodium bicarbonate as a second shortage b
 
 ## Limitations
 
-Shortfall is a course project and decision support only. It is not validated for clinical use, its hospital data is synthetic, and a 7B model can still misread evidence, which is why every clinical claim is checked against its source and every decision is left to a pharmacist. See the report for the full discussion.
+Shortfall is a course project and decision support only. It is not validated for clinical use, its hospital data is synthetic, and the small open-weight models it uses can still misread evidence, which is why every clinical claim is checked against its source and every decision is left to a pharmacist. See the report for the full discussion.
