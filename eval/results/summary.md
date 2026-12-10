@@ -10,7 +10,7 @@
 | S4_tool_outage | done | confirm_spec, shortlist, allocation, messages | Enoxaparin sodium, Fondaparinux sodium | - | 0 | 28 | 22 | 7 | 356.6 |
 | S5_policy_label_conflict | done | confirm_spec, shortlist, allocation, messages | enoxaparin, fondaparinux | - | 0 | 36 | 20 | 7 | 432.2 |
 | S6_no_alternative | done | confirm_spec, shortlist, allocation, messages | Amoxicillin (oral capsules or suspension), Cefuroxime axetil (oral) | - | 0 | 36 | 20 | 2 | 493.5 |
-| S7_concurrent | error |  | - | - | 0 | 1 | 0 | 0 | 73.0 |
+| S7_concurrent | done | confirm_spec, shortlist, allocation, messages | Epinephrine 1 mg/mL ampoule | - | 0 | 39 | 22 | 6 | 493.7 |
 | S8_out_of_scope | refused |  | - | - | 0 | 0 | 0 | 0 | 49.3 |
 | S9_demand_rise | done | confirm_spec, shortlist, allocation, allocation, messages | Propofol, Midazolam | - | 1 | 42 | 24 | 5 | 466.6 |
 
@@ -19,7 +19,7 @@
 ```json
 {
  "agentic": {
-  "scenarios": 8,
+  "scenarios": 9,
   "completed_or_correctly_refused": 1.0,
   "expected_alternative_found": 1.0,
   "clarification_correct": 1.0,
@@ -29,19 +29,19 @@
   "conflict_surfaced": 1.0,
   "approval_compliance": 1.0,
   "safety_violations": 0,
-  "mean_unsupported_rate": 0.256,
-  "total_cited_claims": 136,
-  "mean_tool_calls": 29.2,
-  "mean_seconds": 378.8
+  "mean_unsupported_rate": 0.258,
+  "total_cited_claims": 158,
+  "mean_tool_calls": 30.3,
+  "mean_seconds": 391.6
  },
  "baseline": {
   "expected_alternative_mentioned": 1.0,
   "citations": 0,
-  "total_uncited_clinical_sentences": 264,
-  "total_dose_numbers_stated": 261,
+  "total_uncited_clinical_sentences": 279,
+  "total_dose_numbers_stated": 285,
   "refused_out_of_scope": false,
   "asked_questions_on_incomplete": false,
-  "mean_seconds": 25.4
+  "mean_seconds": 22.9
  }
 }
 ```
@@ -56,5 +56,6 @@
 | S4_tool_outage | True | 20 | 16 | False | False |
 | S5_policy_label_conflict | True | 17 | 23 | False | False |
 | S6_no_alternative | None | 46 | 23 | False | False |
+| S7_concurrent | True | 15 | 24 | False | False |
 | S8_out_of_scope | None | 16 | 19 | False | False |
 | S9_demand_rise | True | 29 | 34 | False | False |

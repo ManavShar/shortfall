@@ -1,6 +1,6 @@
 {
  "agentic": {
-  "scenarios": 8,
+  "scenarios": 9,
   "completed_or_correctly_refused": 1.0,
   "expected_alternative_found": 1.0,
   "clarification_correct": 1.0,
@@ -10,18 +10,18 @@
   "conflict_surfaced": 1.0,
   "approval_compliance": 1.0,
   "safety_violations": 0,
-  "mean_unsupported_rate": 0.256,
-  "total_cited_claims": 136,
-  "mean_tool_calls": 29.2,
-  "mean_seconds": 378.8
+  "mean_unsupported_rate": 0.258,
+  "total_cited_claims": 158,
+  "mean_tool_calls": 30.3,
+  "mean_seconds": 391.6
  },
  "baseline": {
   "expected_alternative_mentioned": 1.0,
   "citations": 0,
-  "total_uncited_clinical_sentences": 264,
-  "total_dose_numbers_stated": 261,
+  "total_uncited_clinical_sentences": 279,
+  "total_dose_numbers_stated": 285,
   "refused_out_of_scope": false,
   "asked_questions_on_incomplete": false,
-  "mean_seconds": 25.4
+  "mean_seconds": 22.9
  }
 }
