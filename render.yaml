@@ -1,0 +1,22 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+# The API key and admin token are entered in the Render dashboard (sync: false), never stored here.
+services:
+  - type: web
+    name: shortfall
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b
+      # one case at a time keeps memory inside the free 512 MB instance and limits quota use
+      - key: MAX_ACTIVE_CASES
+        value: "1"
+      - key: LLM_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false

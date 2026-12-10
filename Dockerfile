@@ -22,4 +22,5 @@ RUN cd backend && python -c "from app.rag.encoders import BiEncoder, CrossEncode
 USER app
 WORKDIR /app/backend
 EXPOSE 7860
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+# Hosts such as Render pass the port in $PORT; 7860 otherwise (Hugging Face Spaces, local Docker).
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

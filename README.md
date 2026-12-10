@@ -66,6 +66,14 @@ docker build -t shortfall .
 docker run -p 7860:7860 --env-file .env shortfall
 ```
 
+### Deploying on Render (free)
+
+The repository contains a Render Blueprint (`render.yaml`) for one free Docker web service. In the Render
+dashboard choose New > Blueprint, connect this GitHub repository, and enter `LLM_API_KEY` (Groq key) and
+`ADMIN_TOKEN` (any password) when asked. The free instance sleeps after inactivity, so the first request after
+a pause takes about a minute, and saved cases are lost when it restarts. Anyone who runs a case on a public
+deployment spends the key's Groq quota (about 150,000 tokens per case), which is why `MAX_ACTIVE_CASES` is 1.
+
 ### Rebuilding the knowledge base
 
 The corpus, index and inventory database are committed. To rebuild from the live sources:
