@@ -1,0 +1,16 @@
+# keep the image to what the Space build sees (tracked files only)
+.git
+.env
+.env.*
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+backend/app/data/models/
+backend/app/data/raw/
+backend/app/data/outputs/
+backend/app/data/checkpoints.sqlite*
+eval/results/
+*.log
